@@ -1,0 +1,4343 @@
+{
+  "season": 2025,
+  "generatedAt": "2026-06-25T16:16:15.047Z",
+  "source": "MLB Stats API + Baseball Savant (Statcast). Tool grades are derived via percentile mapping; see scripts/build-dataset.mjs.",
+  "hitters": [
+    {
+      "id": "592450",
+      "name": "Aaron Judge",
+      "team": "New York Yankees",
+      "position": "RF",
+      "type": "hitter",
+      "grades": {
+        "contact": 70,
+        "power": 80,
+        "speed": 45,
+        "fielding": 60,
+        "arm": 70,
+        "discipline": 80
+      },
+      "stats": {
+        "avg": ".331",
+        "hr": 53,
+        "rbi": 114,
+        "sb": 12,
+        "ops": "1.145"
+      }
+    },
+    {
+      "id": "666182",
+      "name": "Bo Bichette",
+      "team": "Toronto Blue Jays",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 75,
+        "power": 55,
+        "speed": 30,
+        "fielding": 20,
+        "arm": 40,
+        "discipline": 35
+      },
+      "stats": {
+        "avg": ".311",
+        "hr": 18,
+        "rbi": 94,
+        "sb": 4,
+        "ops": ".840"
+      }
+    },
+    {
+      "id": "805779",
+      "name": "Jacob Wilson",
+      "team": "Athletics",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 80,
+        "power": 30,
+        "speed": 45,
+        "fielding": 40,
+        "arm": 60,
+        "discipline": 25
+      },
+      "stats": {
+        "avg": ".311",
+        "hr": 13,
+        "rbi": 63,
+        "sb": 5,
+        "ops": ".799"
+      }
+    },
+    {
+      "id": "543807",
+      "name": "George Springer",
+      "team": "Toronto Blue Jays",
+      "position": "DH",
+      "type": "hitter",
+      "grades": {
+        "contact": 75,
+        "power": 80,
+        "speed": 60,
+        "fielding": 50,
+        "arm": 50,
+        "discipline": 70
+      },
+      "stats": {
+        "avg": ".309",
+        "hr": 32,
+        "rbi": 84,
+        "sb": 18,
+        "ops": ".959"
+      }
+    },
+    {
+      "id": "665161",
+      "name": "Jeremy Peña",
+      "team": "Houston Astros",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 70,
+        "power": 50,
+        "speed": 75,
+        "fielding": 70,
+        "arm": 50,
+        "discipline": 35
+      },
+      "stats": {
+        "avg": ".304",
+        "hr": 17,
+        "rbi": 62,
+        "sb": 20,
+        "ops": ".840"
+      }
+    },
+    {
+      "id": "607208",
+      "name": "Trea Turner",
+      "team": "Philadelphia Phillies",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 70,
+        "power": 35,
+        "speed": 80,
+        "fielding": 75,
+        "arm": 35,
+        "discipline": 35
+      },
+      "stats": {
+        "avg": ".304",
+        "hr": 15,
+        "rbi": 69,
+        "sb": 36,
+        "ops": ".812"
+      }
+    },
+    {
+      "id": "650490",
+      "name": "Yandy Díaz",
+      "team": "Tampa Bay Rays",
+      "position": "DH",
+      "type": "hitter",
+      "grades": {
+        "contact": 75,
+        "power": 60,
+        "speed": 30,
+        "fielding": 50,
+        "arm": 25,
+        "discipline": 50
+      },
+      "stats": {
+        "avg": ".300",
+        "hr": 25,
+        "rbi": 83,
+        "sb": 3,
+        "ops": ".848"
+      }
+    },
+    {
+      "id": "663538",
+      "name": "Nico Hoerner",
+      "team": "Chicago Cubs",
+      "position": "2B",
+      "type": "hitter",
+      "grades": {
+        "contact": 80,
+        "power": 25,
+        "speed": 70,
+        "fielding": 75,
+        "arm": 35,
+        "discipline": 30
+      },
+      "stats": {
+        "avg": ".297",
+        "hr": 7,
+        "rbi": 61,
+        "sb": 29,
+        "ops": ".739"
+      }
+    },
+    {
+      "id": "677951",
+      "name": "Bobby Witt Jr.",
+      "team": "Kansas City Royals",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 70,
+        "power": 65,
+        "speed": 80,
+        "fielding": 80,
+        "arm": 65,
+        "discipline": 40
+      },
+      "stats": {
+        "avg": ".295",
+        "hr": 23,
+        "rbi": 88,
+        "sb": 38,
+        "ops": ".852"
+      }
+    },
+    {
+      "id": "518692",
+      "name": "Freddie Freeman",
+      "team": "Los Angeles Dodgers",
+      "position": "1B",
+      "type": "hitter",
+      "grades": {
+        "contact": 65,
+        "power": 65,
+        "speed": 30,
+        "fielding": 35,
+        "arm": 30,
+        "discipline": 60
+      },
+      "stats": {
+        "avg": ".295",
+        "hr": 24,
+        "rbi": 90,
+        "sb": 6,
+        "ops": ".869"
+      }
+    },
+    {
+      "id": "647304",
+      "name": "Josh Naylor",
+      "team": "Seattle Mariners",
+      "position": "1B",
+      "type": "hitter",
+      "grades": {
+        "contact": 75,
+        "power": 50,
+        "speed": 30,
+        "fielding": 60,
+        "arm": 45,
+        "discipline": 45
+      },
+      "stats": {
+        "avg": ".295",
+        "hr": 20,
+        "rbi": 92,
+        "sb": 30,
+        "ops": ".815"
+      }
+    },
+    {
+      "id": "665489",
+      "name": "Vladimir Guerrero Jr.",
+      "team": "Toronto Blue Jays",
+      "position": "1B",
+      "type": "hitter",
+      "grades": {
+        "contact": 75,
+        "power": 65,
+        "speed": 40,
+        "fielding": 45,
+        "arm": 40,
+        "discipline": 70
+      },
+      "stats": {
+        "avg": ".292",
+        "hr": 23,
+        "rbi": 84,
+        "sb": 6,
+        "ops": ".848"
+      }
+    },
+    {
+      "id": "650333",
+      "name": "Luis Arraez",
+      "team": "San Diego Padres",
+      "position": "1B",
+      "type": "hitter",
+      "grades": {
+        "contact": 80,
+        "power": 25,
+        "speed": 40,
+        "fielding": 25,
+        "arm": 25,
+        "discipline": 25
+      },
+      "stats": {
+        "avg": ".292",
+        "hr": 8,
+        "rbi": 61,
+        "sb": 11,
+        "ops": ".719"
+      }
+    },
+    {
+      "id": "672695",
+      "name": "Geraldo Perdomo",
+      "team": "Arizona Diamondbacks",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 75,
+        "power": 45,
+        "speed": 55,
+        "fielding": 65,
+        "arm": 65,
+        "discipline": 75
+      },
+      "stats": {
+        "avg": ".290",
+        "hr": 20,
+        "rbi": 100,
+        "sb": 27,
+        "ops": ".851"
+      }
+    },
+    {
+      "id": "676475",
+      "name": "Alec Burleson",
+      "team": "St. Louis Cardinals",
+      "position": "1B",
+      "type": "hitter",
+      "grades": {
+        "contact": 70,
+        "power": 55,
+        "speed": 30,
+        "fielding": 40,
+        "arm": 55,
+        "discipline": 40
+      },
+      "stats": {
+        "avg": ".290",
+        "hr": 18,
+        "rbi": 69,
+        "sb": 5,
+        "ops": ".802"
+      }
+    },
+    {
+      "id": "686217",
+      "name": "Sal Frelick",
+      "team": "Milwaukee Brewers",
+      "position": "RF",
+      "type": "hitter",
+      "grades": {
+        "contact": 65,
+        "power": 25,
+        "speed": 75,
+        "fielding": 70,
+        "arm": 65,
+        "discipline": 45
+      },
+      "stats": {
+        "avg": ".288",
+        "hr": 12,
+        "rbi": 63,
+        "sb": 19,
+        "ops": ".756"
+      }
+    },
+    {
+      "id": "668930",
+      "name": "Brice Turang",
+      "team": "Milwaukee Brewers",
+      "position": "2B",
+      "type": "hitter",
+      "grades": {
+        "contact": 60,
+        "power": 45,
+        "speed": 75,
+        "fielding": 50,
+        "arm": 50,
+        "discipline": 65
+      },
+      "stats": {
+        "avg": ".288",
+        "hr": 18,
+        "rbi": 81,
+        "sb": 24,
+        "ops": ".794"
+      }
+    },
+    {
+      "id": "680977",
+      "name": "Brendan Donovan",
+      "team": "St. Louis Cardinals",
+      "position": "2B",
+      "type": "hitter",
+      "grades": {
+        "contact": 75,
+        "power": 45,
+        "speed": 35,
+        "fielding": 50,
+        "arm": 50,
+        "discipline": 50
+      },
+      "stats": {
+        "avg": ".287",
+        "hr": 10,
+        "rbi": 50,
+        "sb": 3,
+        "ops": ".775"
+      }
+    },
+    {
+      "id": "664761",
+      "name": "Alec Bohm",
+      "team": "Philadelphia Phillies",
+      "position": "3B",
+      "type": "hitter",
+      "grades": {
+        "contact": 70,
+        "power": 35,
+        "speed": 35,
+        "fielding": 45,
+        "arm": 30,
+        "discipline": 30
+      },
+      "stats": {
+        "avg": ".287",
+        "hr": 11,
+        "rbi": 59,
+        "sb": 2,
+        "ops": ".740"
+      }
+    },
+    {
+      "id": "672580",
+      "name": "Maikel Garcia",
+      "team": "Kansas City Royals",
+      "position": "3B",
+      "type": "hitter",
+      "grades": {
+        "contact": 70,
+        "power": 45,
+        "speed": 60,
+        "fielding": 75,
+        "arm": 65,
+        "discipline": 55
+      },
+      "stats": {
+        "avg": ".286",
+        "hr": 16,
+        "rbi": 74,
+        "sb": 23,
+        "ops": ".800"
+      }
+    },
+    {
+      "id": "669364",
+      "name": "Xavier Edwards",
+      "team": "Miami Marlins",
+      "position": "2B",
+      "type": "hitter",
+      "grades": {
+        "contact": 65,
+        "power": 20,
+        "speed": 65,
+        "fielding": 55,
+        "arm": 30,
+        "discipline": 45
+      },
+      "stats": {
+        "avg": ".283",
+        "hr": 3,
+        "rbi": 43,
+        "sb": 27,
+        "ops": ".696"
+      }
+    },
+    {
+      "id": "606466",
+      "name": "Ketel Marte",
+      "team": "Arizona Diamondbacks",
+      "position": "2B",
+      "type": "hitter",
+      "grades": {
+        "contact": 70,
+        "power": 75,
+        "speed": 35,
+        "fielding": 55,
+        "arm": 75,
+        "discipline": 70
+      },
+      "stats": {
+        "avg": ".283",
+        "hr": 28,
+        "rbi": 72,
+        "sb": 4,
+        "ops": ".893"
+      }
+    },
+    {
+      "id": "608070",
+      "name": "José Ramírez",
+      "team": "Cleveland Guardians",
+      "position": "3B",
+      "type": "hitter",
+      "grades": {
+        "contact": 75,
+        "power": 60,
+        "speed": 70,
+        "fielding": 70,
+        "arm": 45,
+        "discipline": 60
+      },
+      "stats": {
+        "avg": ".283",
+        "hr": 30,
+        "rbi": 85,
+        "sb": 44,
+        "ops": ".863"
+      }
+    },
+    {
+      "id": "672386",
+      "name": "Alejandro Kirk",
+      "team": "Toronto Blue Jays",
+      "position": "C",
+      "type": "hitter",
+      "grades": {
+        "contact": 75,
+        "power": 50,
+        "speed": 20,
+        "fielding": 50,
+        "arm": 50,
+        "discipline": 60
+      },
+      "stats": {
+        "avg": ".282",
+        "hr": 15,
+        "rbi": 76,
+        "sb": 1,
+        "ops": ".769"
+      }
+    },
+    {
+      "id": "660271",
+      "name": "Shohei Ohtani",
+      "team": "Los Angeles Dodgers",
+      "position": "DH",
+      "type": "hitter",
+      "grades": {
+        "contact": 60,
+        "power": 80,
+        "speed": 60,
+        "fielding": 50,
+        "arm": 50,
+        "discipline": 80
+      },
+      "stats": {
+        "avg": ".282",
+        "hr": 55,
+        "rbi": 102,
+        "sb": 20,
+        "ops": "1.014"
+      }
+    },
+    {
+      "id": "656811",
+      "name": "Ryan O'Hearn",
+      "team": "San Diego Padres",
+      "position": "1B",
+      "type": "hitter",
+      "grades": {
+        "contact": 60,
+        "power": 45,
+        "speed": 50,
+        "fielding": 65,
+        "arm": 35,
+        "discipline": 65
+      },
+      "stats": {
+        "avg": ".281",
+        "hr": 17,
+        "rbi": 63,
+        "sb": 3,
+        "ops": ".803"
+      }
+    },
+    {
+      "id": "696100",
+      "name": "Hunter Goodman",
+      "team": "Colorado Rockies",
+      "position": "C",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 70,
+        "speed": 50,
+        "fielding": 50,
+        "arm": 50,
+        "discipline": 30
+      },
+      "stats": {
+        "avg": ".278",
+        "hr": 31,
+        "rbi": 91,
+        "sb": 1,
+        "ops": ".843"
+      }
+    },
+    {
+      "id": "676391",
+      "name": "Ernie Clement",
+      "team": "Toronto Blue Jays",
+      "position": "3B",
+      "type": "hitter",
+      "grades": {
+        "contact": 65,
+        "power": 25,
+        "speed": 65,
+        "fielding": 75,
+        "arm": 30,
+        "discipline": 20
+      },
+      "stats": {
+        "avg": ".277",
+        "hr": 9,
+        "rbi": 50,
+        "sb": 6,
+        "ops": ".711"
+      }
+    },
+    {
+      "id": "669127",
+      "name": "Shea Langeliers",
+      "team": "Athletics",
+      "position": "C",
+      "type": "hitter",
+      "grades": {
+        "contact": 55,
+        "power": 70,
+        "speed": 65,
+        "fielding": 50,
+        "arm": 50,
+        "discipline": 40
+      },
+      "stats": {
+        "avg": ".277",
+        "hr": 31,
+        "rbi": 72,
+        "sb": 7,
+        "ops": ".861"
+      }
+    },
+    {
+      "id": "691016",
+      "name": "Tyler Soderstrom",
+      "team": "Athletics",
+      "position": "LF",
+      "type": "hitter",
+      "grades": {
+        "contact": 60,
+        "power": 60,
+        "speed": 50,
+        "fielding": 55,
+        "arm": 70,
+        "discipline": 50
+      },
+      "stats": {
+        "avg": ".276",
+        "hr": 25,
+        "rbi": 93,
+        "sb": 8,
+        "ops": ".820"
+      }
+    },
+    {
+      "id": "621043",
+      "name": "Carlos Correa",
+      "team": "Houston Astros",
+      "position": "3B",
+      "type": "hitter",
+      "grades": {
+        "contact": 70,
+        "power": 40,
+        "speed": 30,
+        "fielding": 55,
+        "arm": 50,
+        "discipline": 45
+      },
+      "stats": {
+        "avg": ".276",
+        "hr": 13,
+        "rbi": 52,
+        "sb": 0,
+        "ops": ".734"
+      }
+    },
+    {
+      "id": "592518",
+      "name": "Manny Machado",
+      "team": "San Diego Padres",
+      "position": "3B",
+      "type": "hitter",
+      "grades": {
+        "contact": 65,
+        "power": 65,
+        "speed": 30,
+        "fielding": 30,
+        "arm": 45,
+        "discipline": 45
+      },
+      "stats": {
+        "avg": ".275",
+        "hr": 27,
+        "rbi": 95,
+        "sb": 14,
+        "ops": ".795"
+      }
+    },
+    {
+      "id": "502671",
+      "name": "Paul Goldschmidt",
+      "team": "New York Yankees",
+      "position": "1B",
+      "type": "hitter",
+      "grades": {
+        "contact": 60,
+        "power": 40,
+        "speed": 30,
+        "fielding": 40,
+        "arm": 20,
+        "discipline": 35
+      },
+      "stats": {
+        "avg": ".274",
+        "hr": 10,
+        "rbi": 45,
+        "sb": 5,
+        "ops": ".731"
+      }
+    },
+    {
+      "id": "683002",
+      "name": "Gunnar Henderson",
+      "team": "Baltimore Orioles",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 65,
+        "power": 45,
+        "speed": 70,
+        "fielding": 40,
+        "arm": 60,
+        "discipline": 60
+      },
+      "stats": {
+        "avg": ".274",
+        "hr": 17,
+        "rbi": 68,
+        "sb": 30,
+        "ops": ".787"
+      }
+    },
+    {
+      "id": "624413",
+      "name": "Pete Alonso",
+      "team": "New York Mets",
+      "position": "1B",
+      "type": "hitter",
+      "grades": {
+        "contact": 60,
+        "power": 80,
+        "speed": 25,
+        "fielding": 25,
+        "arm": 25,
+        "discipline": 50
+      },
+      "stats": {
+        "avg": ".272",
+        "hr": 38,
+        "rbi": 126,
+        "sb": 1,
+        "ops": ".871"
+      }
+    },
+    {
+      "id": "621566",
+      "name": "Matt Olson",
+      "team": "Atlanta Braves",
+      "position": "1B",
+      "type": "hitter",
+      "grades": {
+        "contact": 50,
+        "power": 65,
+        "speed": 20,
+        "fielding": 75,
+        "arm": 35,
+        "discipline": 70
+      },
+      "stats": {
+        "avg": ".272",
+        "hr": 29,
+        "rbi": 95,
+        "sb": 1,
+        "ops": ".850"
+      }
+    },
+    {
+      "id": "641355",
+      "name": "Cody Bellinger",
+      "team": "New York Yankees",
+      "position": "LF",
+      "type": "hitter",
+      "grades": {
+        "contact": 60,
+        "power": 55,
+        "speed": 65,
+        "fielding": 70,
+        "arm": 75,
+        "discipline": 50
+      },
+      "stats": {
+        "avg": ".272",
+        "hr": 29,
+        "rbi": 98,
+        "sb": 13,
+        "ops": ".814"
+      }
+    },
+    {
+      "id": "680757",
+      "name": "Steven Kwan",
+      "team": "Cleveland Guardians",
+      "position": "LF",
+      "type": "hitter",
+      "grades": {
+        "contact": 70,
+        "power": 30,
+        "speed": 50,
+        "fielding": 65,
+        "arm": 70,
+        "discipline": 45
+      },
+      "stats": {
+        "avg": ".272",
+        "hr": 11,
+        "rbi": 56,
+        "sb": 21,
+        "ops": ".704"
+      }
+    },
+    {
+      "id": "681624",
+      "name": "Andy Pages",
+      "team": "Los Angeles Dodgers",
+      "position": "CF",
+      "type": "hitter",
+      "grades": {
+        "contact": 55,
+        "power": 55,
+        "speed": 60,
+        "fielding": 75,
+        "arm": 80,
+        "discipline": 25
+      },
+      "stats": {
+        "avg": ".272",
+        "hr": 27,
+        "rbi": 86,
+        "sb": 14,
+        "ops": ".774"
+      }
+    },
+    {
+      "id": "694192",
+      "name": "Jackson Chourio",
+      "team": "Milwaukee Brewers",
+      "position": "CF",
+      "type": "hitter",
+      "grades": {
+        "contact": 50,
+        "power": 50,
+        "speed": 75,
+        "fielding": 60,
+        "arm": 65,
+        "discipline": 25
+      },
+      "stats": {
+        "avg": ".270",
+        "hr": 21,
+        "rbi": 78,
+        "sb": 21,
+        "ops": ".771"
+      }
+    },
+    {
+      "id": "666158",
+      "name": "Gavin Lux",
+      "team": "Cincinnati Reds",
+      "position": "DH",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 20,
+        "speed": 55,
+        "fielding": 25,
+        "arm": 65,
+        "discipline": 65
+      },
+      "stats": {
+        "avg": ".269",
+        "hr": 5,
+        "rbi": 53,
+        "sb": 1,
+        "ops": ".724"
+      }
+    },
+    {
+      "id": "665487",
+      "name": "Fernando Tatis Jr.",
+      "team": "San Diego Padres",
+      "position": "RF",
+      "type": "hitter",
+      "grades": {
+        "contact": 65,
+        "power": 65,
+        "speed": 70,
+        "fielding": 70,
+        "arm": 80,
+        "discipline": 75
+      },
+      "stats": {
+        "avg": ".268",
+        "hr": 25,
+        "rbi": 71,
+        "sb": 32,
+        "ops": ".814"
+      }
+    },
+    {
+      "id": "596019",
+      "name": "Francisco Lindor",
+      "team": "New York Mets",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 60,
+        "power": 60,
+        "speed": 55,
+        "fielding": 65,
+        "arm": 45,
+        "discipline": 50
+      },
+      "stats": {
+        "avg": ".267",
+        "hr": 31,
+        "rbi": 86,
+        "sb": 31,
+        "ops": ".812"
+      }
+    },
+    {
+      "id": "677594",
+      "name": "Julio Rodríguez",
+      "team": "Seattle Mariners",
+      "position": "CF",
+      "type": "hitter",
+      "grades": {
+        "contact": 60,
+        "power": 65,
+        "speed": 75,
+        "fielding": 75,
+        "arm": 80,
+        "discipline": 35
+      },
+      "stats": {
+        "avg": ".267",
+        "hr": 32,
+        "rbi": 95,
+        "sb": 30,
+        "ops": ".798"
+      }
+    },
+    {
+      "id": "808982",
+      "name": "Jung Hoo Lee",
+      "team": "San Francisco Giants",
+      "position": "CF",
+      "type": "hitter",
+      "grades": {
+        "contact": 70,
+        "power": 30,
+        "speed": 65,
+        "fielding": 35,
+        "arm": 70,
+        "discipline": 45
+      },
+      "stats": {
+        "avg": ".266",
+        "hr": 8,
+        "rbi": 55,
+        "sb": 10,
+        "ops": ".734"
+      }
+    },
+    {
+      "id": "663656",
+      "name": "Kyle Tucker",
+      "team": "Chicago Cubs",
+      "position": "RF",
+      "type": "hitter",
+      "grades": {
+        "contact": 65,
+        "power": 65,
+        "speed": 45,
+        "fielding": 45,
+        "arm": 65,
+        "discipline": 75
+      },
+      "stats": {
+        "avg": ".266",
+        "hr": 22,
+        "rbi": 73,
+        "sb": 25,
+        "ops": ".841"
+      }
+    },
+    {
+      "id": "593871",
+      "name": "Jorge Polanco",
+      "team": "Seattle Mariners",
+      "position": "DH",
+      "type": "hitter",
+      "grades": {
+        "contact": 65,
+        "power": 65,
+        "speed": 45,
+        "fielding": 40,
+        "arm": 45,
+        "discipline": 45
+      },
+      "stats": {
+        "avg": ".265",
+        "hr": 26,
+        "rbi": 78,
+        "sb": 6,
+        "ops": ".821"
+      }
+    },
+    {
+      "id": "514888",
+      "name": "Jose Altuve",
+      "team": "Houston Astros",
+      "position": "2B",
+      "type": "hitter",
+      "grades": {
+        "contact": 50,
+        "power": 45,
+        "speed": 40,
+        "fielding": 35,
+        "arm": 40,
+        "discipline": 50
+      },
+      "stats": {
+        "avg": ".265",
+        "hr": 26,
+        "rbi": 77,
+        "sb": 10,
+        "ops": ".771"
+      }
+    },
+    {
+      "id": "641487",
+      "name": "J.P. Crawford",
+      "team": "Seattle Mariners",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 60,
+        "power": 30,
+        "speed": 40,
+        "fielding": 20,
+        "arm": 30,
+        "discipline": 70
+      },
+      "stats": {
+        "avg": ".265",
+        "hr": 12,
+        "rbi": 58,
+        "sb": 8,
+        "ops": ".722"
+      }
+    },
+    {
+      "id": "672820",
+      "name": "Lenyn Sosa",
+      "team": "Chicago White Sox",
+      "position": "2B",
+      "type": "hitter",
+      "grades": {
+        "contact": 55,
+        "power": 60,
+        "speed": 35,
+        "fielding": 40,
+        "arm": 30,
+        "discipline": 20
+      },
+      "stats": {
+        "avg": ".264",
+        "hr": 22,
+        "rbi": 75,
+        "sb": 2,
+        "ops": ".727"
+      }
+    },
+    {
+      "id": "621439",
+      "name": "Byron Buxton",
+      "team": "Minnesota Twins",
+      "position": "CF",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 80,
+        "speed": 80,
+        "fielding": 60,
+        "arm": 70,
+        "discipline": 45
+      },
+      "stats": {
+        "avg": ".264",
+        "hr": 35,
+        "rbi": 83,
+        "sb": 24,
+        "ops": ".878"
+      }
+    },
+    {
+      "id": "694384",
+      "name": "Nolan Schanuel",
+      "team": "Los Angeles Angels",
+      "position": "1B",
+      "type": "hitter",
+      "grades": {
+        "contact": 65,
+        "power": 30,
+        "speed": 30,
+        "fielding": 45,
+        "arm": 25,
+        "discipline": 65
+      },
+      "stats": {
+        "avg": ".264",
+        "hr": 12,
+        "rbi": 53,
+        "sb": 5,
+        "ops": ".742"
+      }
+    },
+    {
+      "id": "691406",
+      "name": "Junior Caminero",
+      "team": "Tampa Bay Rays",
+      "position": "3B",
+      "type": "hitter",
+      "grades": {
+        "contact": 55,
+        "power": 75,
+        "speed": 40,
+        "fielding": 40,
+        "arm": 40,
+        "discipline": 35
+      },
+      "stats": {
+        "avg": ".264",
+        "hr": 45,
+        "rbi": 110,
+        "sb": 7,
+        "ops": ".846"
+      }
+    },
+    {
+      "id": "686469",
+      "name": "Vinnie Pasquantino",
+      "team": "Kansas City Royals",
+      "position": "1B",
+      "type": "hitter",
+      "grades": {
+        "contact": 60,
+        "power": 65,
+        "speed": 25,
+        "fielding": 30,
+        "arm": 25,
+        "discipline": 40
+      },
+      "stats": {
+        "avg": ".264",
+        "hr": 32,
+        "rbi": 113,
+        "sb": 1,
+        "ops": ".798"
+      }
+    },
+    {
+      "id": "682829",
+      "name": "Elly De La Cruz",
+      "team": "Cincinnati Reds",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 45,
+        "speed": 75,
+        "fielding": 40,
+        "arm": 80,
+        "discipline": 60
+      },
+      "stats": {
+        "avg": ".264",
+        "hr": 22,
+        "rbi": 86,
+        "sb": 37,
+        "ops": ".776"
+      }
+    },
+    {
+      "id": "592885",
+      "name": "Christian Yelich",
+      "team": "Milwaukee Brewers",
+      "position": "DH",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 55,
+        "speed": 65,
+        "fielding": 50,
+        "arm": 35,
+        "discipline": 60
+      },
+      "stats": {
+        "avg": ".264",
+        "hr": 29,
+        "rbi": 103,
+        "sb": 16,
+        "ops": ".795"
+      }
+    },
+    {
+      "id": "665742",
+      "name": "Juan Soto",
+      "team": "New York Mets",
+      "position": "RF",
+      "type": "hitter",
+      "grades": {
+        "contact": 65,
+        "power": 80,
+        "speed": 35,
+        "fielding": 25,
+        "arm": 60,
+        "discipline": 80
+      },
+      "stats": {
+        "avg": ".263",
+        "hr": 43,
+        "rbi": 105,
+        "sb": 38,
+        "ops": ".921"
+      }
+    },
+    {
+      "id": "596115",
+      "name": "Trevor Story",
+      "team": "Boston Red Sox",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 40,
+        "power": 50,
+        "speed": 70,
+        "fielding": 25,
+        "arm": 40,
+        "discipline": 25
+      },
+      "stats": {
+        "avg": ".263",
+        "hr": 25,
+        "rbi": 96,
+        "sb": 31,
+        "ops": ".741"
+      }
+    },
+    {
+      "id": "593428",
+      "name": "Xander Bogaerts",
+      "team": "San Diego Padres",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 60,
+        "power": 35,
+        "speed": 55,
+        "fielding": 70,
+        "arm": 40,
+        "discipline": 50
+      },
+      "stats": {
+        "avg": ".263",
+        "hr": 11,
+        "rbi": 53,
+        "sb": 20,
+        "ops": ".719"
+      }
+    },
+    {
+      "id": "607043",
+      "name": "Brandon Nimmo",
+      "team": "New York Mets",
+      "position": "LF",
+      "type": "hitter",
+      "grades": {
+        "contact": 50,
+        "power": 50,
+        "speed": 50,
+        "fielding": 50,
+        "arm": 75,
+        "discipline": 45
+      },
+      "stats": {
+        "avg": ".262",
+        "hr": 25,
+        "rbi": 92,
+        "sb": 13,
+        "ops": ".760"
+      }
+    },
+    {
+      "id": "667670",
+      "name": "Brent Rooker",
+      "team": "Athletics",
+      "position": "DH",
+      "type": "hitter",
+      "grades": {
+        "contact": 55,
+        "power": 70,
+        "speed": 55,
+        "fielding": 50,
+        "arm": 55,
+        "discipline": 55
+      },
+      "stats": {
+        "avg": ".262",
+        "hr": 30,
+        "rbi": 89,
+        "sb": 6,
+        "ops": ".814"
+      }
+    },
+    {
+      "id": "547180",
+      "name": "Bryce Harper",
+      "team": "Philadelphia Phillies",
+      "position": "1B",
+      "type": "hitter",
+      "grades": {
+        "contact": 60,
+        "power": 70,
+        "speed": 45,
+        "fielding": 55,
+        "arm": 25,
+        "discipline": 70
+      },
+      "stats": {
+        "avg": ".261",
+        "hr": 27,
+        "rbi": 75,
+        "sb": 12,
+        "ops": ".844"
+      }
+    },
+    {
+      "id": "683737",
+      "name": "Michael Busch",
+      "team": "Chicago Cubs",
+      "position": "1B",
+      "type": "hitter",
+      "grades": {
+        "contact": 55,
+        "power": 75,
+        "speed": 40,
+        "fielding": 50,
+        "arm": 70,
+        "discipline": 60
+      },
+      "stats": {
+        "avg": ".261",
+        "hr": 34,
+        "rbi": 90,
+        "sb": 4,
+        "ops": ".866"
+      }
+    },
+    {
+      "id": "670770",
+      "name": "TJ Friedl",
+      "team": "Cincinnati Reds",
+      "position": "CF",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 25,
+        "speed": 45,
+        "fielding": 55,
+        "arm": 50,
+        "discipline": 70
+      },
+      "stats": {
+        "avg": ".261",
+        "hr": 14,
+        "rbi": 53,
+        "sb": 12,
+        "ops": ".742"
+      }
+    },
+    {
+      "id": "661388",
+      "name": "William Contreras",
+      "team": "Milwaukee Brewers",
+      "position": "C",
+      "type": "hitter",
+      "grades": {
+        "contact": 55,
+        "power": 35,
+        "speed": 30,
+        "fielding": 50,
+        "arm": 50,
+        "discipline": 75
+      },
+      "stats": {
+        "avg": ".260",
+        "hr": 17,
+        "rbi": 76,
+        "sb": 6,
+        "ops": ".754"
+      }
+    },
+    {
+      "id": "682998",
+      "name": "Corbin Carroll",
+      "team": "Arizona Diamondbacks",
+      "position": "RF",
+      "type": "hitter",
+      "grades": {
+        "contact": 55,
+        "power": 75,
+        "speed": 80,
+        "fielding": 75,
+        "arm": 70,
+        "discipline": 65
+      },
+      "stats": {
+        "avg": ".259",
+        "hr": 31,
+        "rbi": 84,
+        "sb": 32,
+        "ops": ".884"
+      }
+    },
+    {
+      "id": "656716",
+      "name": "Zach McKinstry",
+      "team": "Detroit Tigers",
+      "position": "3B",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 35,
+        "speed": 70,
+        "fielding": 55,
+        "arm": 70,
+        "discipline": 55
+      },
+      "stats": {
+        "avg": ".259",
+        "hr": 12,
+        "rbi": 49,
+        "sb": 19,
+        "ops": ".771"
+      }
+    },
+    {
+      "id": "682985",
+      "name": "Riley Greene",
+      "team": "Detroit Tigers",
+      "position": "LF",
+      "type": "hitter",
+      "grades": {
+        "contact": 35,
+        "power": 75,
+        "speed": 35,
+        "fielding": 55,
+        "arm": 60,
+        "discipline": 40
+      },
+      "stats": {
+        "avg": ".258",
+        "hr": 36,
+        "rbi": 111,
+        "sb": 2,
+        "ops": ".806"
+      }
+    },
+    {
+      "id": "605141",
+      "name": "Mookie Betts",
+      "team": "Los Angeles Dodgers",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 65,
+        "power": 45,
+        "speed": 40,
+        "fielding": 70,
+        "arm": 40,
+        "discipline": 55
+      },
+      "stats": {
+        "avg": ".258",
+        "hr": 20,
+        "rbi": 82,
+        "sb": 8,
+        "ops": ".732"
+      }
+    },
+    {
+      "id": "687597",
+      "name": "Jordan Beck",
+      "team": "Colorado Rockies",
+      "position": "LF",
+      "type": "hitter",
+      "grades": {
+        "contact": 30,
+        "power": 40,
+        "speed": 75,
+        "fielding": 45,
+        "arm": 60,
+        "discipline": 40
+      },
+      "stats": {
+        "avg": ".258",
+        "hr": 16,
+        "rbi": 53,
+        "sb": 19,
+        "ops": ".733"
+      }
+    },
+    {
+      "id": "575929",
+      "name": "Willson Contreras",
+      "team": "St. Louis Cardinals",
+      "position": "1B",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 65,
+        "speed": 50,
+        "fielding": 70,
+        "arm": 50,
+        "discipline": 45
+      },
+      "stats": {
+        "avg": ".257",
+        "hr": 20,
+        "rbi": 80,
+        "sb": 5,
+        "ops": ".791"
+      }
+    },
+    {
+      "id": "687263",
+      "name": "Zach Neto",
+      "team": "Los Angeles Angels",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 40,
+        "power": 75,
+        "speed": 60,
+        "fielding": 30,
+        "arm": 55,
+        "discipline": 30
+      },
+      "stats": {
+        "avg": ".257",
+        "hr": 26,
+        "rbi": 62,
+        "sb": 26,
+        "ops": ".793"
+      }
+    },
+    {
+      "id": "592663",
+      "name": "J.T. Realmuto",
+      "team": "Philadelphia Phillies",
+      "position": "C",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 35,
+        "speed": 60,
+        "fielding": 50,
+        "arm": 50,
+        "discipline": 35
+      },
+      "stats": {
+        "avg": ".257",
+        "hr": 12,
+        "rbi": 52,
+        "sb": 8,
+        "ops": ".699"
+      }
+    },
+    {
+      "id": "682928",
+      "name": "CJ Abrams",
+      "team": "Washington Nationals",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 40,
+        "speed": 65,
+        "fielding": 25,
+        "arm": 55,
+        "discipline": 30
+      },
+      "stats": {
+        "avg": ".257",
+        "hr": 19,
+        "rbi": 60,
+        "sb": 31,
+        "ops": ".748"
+      }
+    },
+    {
+      "id": "681082",
+      "name": "Bryson Stott",
+      "team": "Philadelphia Phillies",
+      "position": "2B",
+      "type": "hitter",
+      "grades": {
+        "contact": 50,
+        "power": 35,
+        "speed": 75,
+        "fielding": 70,
+        "arm": 50,
+        "discipline": 60
+      },
+      "stats": {
+        "avg": ".257",
+        "hr": 13,
+        "rbi": 66,
+        "sb": 24,
+        "ops": ".719"
+      }
+    },
+    {
+      "id": "673237",
+      "name": "Yainer Diaz",
+      "team": "Houston Astros",
+      "position": "C",
+      "type": "hitter",
+      "grades": {
+        "contact": 60,
+        "power": 55,
+        "speed": 45,
+        "fielding": 50,
+        "arm": 50,
+        "discipline": 20
+      },
+      "stats": {
+        "avg": ".256",
+        "hr": 20,
+        "rbi": 70,
+        "sb": 1,
+        "ops": ".701"
+      }
+    },
+    {
+      "id": "680776",
+      "name": "Jarren Duran",
+      "team": "Boston Red Sox",
+      "position": "LF",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 40,
+        "speed": 75,
+        "fielding": 40,
+        "arm": 60,
+        "discipline": 50
+      },
+      "stats": {
+        "avg": ".256",
+        "hr": 16,
+        "rbi": 84,
+        "sb": 24,
+        "ops": ".774"
+      }
+    },
+    {
+      "id": "671218",
+      "name": "Heliot Ramos",
+      "team": "San Francisco Giants",
+      "position": "LF",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 40,
+        "speed": 50,
+        "fielding": 25,
+        "arm": 65,
+        "discipline": 40
+      },
+      "stats": {
+        "avg": ".256",
+        "hr": 21,
+        "rbi": 69,
+        "sb": 6,
+        "ops": ".728"
+      }
+    },
+    {
+      "id": "664040",
+      "name": "Brandon Lowe",
+      "team": "Tampa Bay Rays",
+      "position": "2B",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 70,
+        "speed": 35,
+        "fielding": 20,
+        "arm": 30,
+        "discipline": 35
+      },
+      "stats": {
+        "avg": ".256",
+        "hr": 31,
+        "rbi": 83,
+        "sb": 3,
+        "ops": ".784"
+      }
+    },
+    {
+      "id": "702332",
+      "name": "Caleb Durbin",
+      "team": "Milwaukee Brewers",
+      "position": "3B",
+      "type": "hitter",
+      "grades": {
+        "contact": 60,
+        "power": 30,
+        "speed": 60,
+        "fielding": 55,
+        "arm": 40,
+        "discipline": 30
+      },
+      "stats": {
+        "avg": ".256",
+        "hr": 11,
+        "rbi": 53,
+        "sb": 18,
+        "ops": ".721"
+      }
+    },
+    {
+      "id": "695578",
+      "name": "James Wood",
+      "team": "Washington Nationals",
+      "position": "LF",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 70,
+        "speed": 55,
+        "fielding": 30,
+        "arm": 75,
+        "discipline": 70
+      },
+      "stats": {
+        "avg": ".256",
+        "hr": 31,
+        "rbi": 94,
+        "sb": 15,
+        "ops": ".825"
+      }
+    },
+    {
+      "id": "650402",
+      "name": "Gleyber Torres",
+      "team": "Detroit Tigers",
+      "position": "2B",
+      "type": "hitter",
+      "grades": {
+        "contact": 60,
+        "power": 50,
+        "speed": 30,
+        "fielding": 35,
+        "arm": 40,
+        "discipline": 75
+      },
+      "stats": {
+        "avg": ".256",
+        "hr": 16,
+        "rbi": 74,
+        "sb": 4,
+        "ops": ".745"
+      }
+    },
+    {
+      "id": "700250",
+      "name": "Ben Rice",
+      "team": "New York Yankees",
+      "position": "1B",
+      "type": "hitter",
+      "grades": {
+        "contact": 60,
+        "power": 75,
+        "speed": 55,
+        "fielding": 50,
+        "arm": 20,
+        "discipline": 55
+      },
+      "stats": {
+        "avg": ".255",
+        "hr": 26,
+        "rbi": 65,
+        "sb": 3,
+        "ops": ".836"
+      }
+    },
+    {
+      "id": "805367",
+      "name": "Chase Meidroth",
+      "team": "Chicago White Sox",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 55,
+        "power": 20,
+        "speed": 50,
+        "fielding": 55,
+        "arm": 30,
+        "discipline": 55
+      },
+      "stats": {
+        "avg": ".253",
+        "hr": 5,
+        "rbi": 23,
+        "sb": 14,
+        "ops": ".649"
+      }
+    },
+    {
+      "id": "691026",
+      "name": "Masyn Winn",
+      "team": "St. Louis Cardinals",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 25,
+        "speed": 60,
+        "fielding": 80,
+        "arm": 65,
+        "discipline": 35
+      },
+      "stats": {
+        "avg": ".253",
+        "hr": 9,
+        "rbi": 51,
+        "sb": 9,
+        "ops": ".673"
+      }
+    },
+    {
+      "id": "646240",
+      "name": "Rafael Devers",
+      "team": "San Francisco Giants",
+      "position": "DH",
+      "type": "hitter",
+      "grades": {
+        "contact": 40,
+        "power": 70,
+        "speed": 20,
+        "fielding": 50,
+        "arm": 25,
+        "discipline": 80
+      },
+      "stats": {
+        "avg": ".252",
+        "hr": 35,
+        "rbi": 109,
+        "sb": 1,
+        "ops": ".851"
+      }
+    },
+    {
+      "id": "671277",
+      "name": "Luis García Jr.",
+      "team": "Washington Nationals",
+      "position": "2B",
+      "type": "hitter",
+      "grades": {
+        "contact": 65,
+        "power": 55,
+        "speed": 40,
+        "fielding": 30,
+        "arm": 45,
+        "discipline": 25
+      },
+      "stats": {
+        "avg": ".252",
+        "hr": 16,
+        "rbi": 66,
+        "sb": 14,
+        "ops": ".701"
+      }
+    },
+    {
+      "id": "657757",
+      "name": "Gavin Sheets",
+      "team": "San Diego Padres",
+      "position": "LF",
+      "type": "hitter",
+      "grades": {
+        "contact": 55,
+        "power": 55,
+        "speed": 40,
+        "fielding": 50,
+        "arm": 60,
+        "discipline": 45
+      },
+      "stats": {
+        "avg": ".252",
+        "hr": 19,
+        "rbi": 71,
+        "sb": 2,
+        "ops": ".746"
+      }
+    },
+    {
+      "id": "673962",
+      "name": "Josh Jung",
+      "team": "Texas Rangers",
+      "position": "3B",
+      "type": "hitter",
+      "grades": {
+        "contact": 40,
+        "power": 40,
+        "speed": 35,
+        "fielding": 65,
+        "arm": 55,
+        "discipline": 25
+      },
+      "stats": {
+        "avg": ".251",
+        "hr": 14,
+        "rbi": 61,
+        "sb": 4,
+        "ops": ".684"
+      }
+    },
+    {
+      "id": "669701",
+      "name": "Josh Smith",
+      "team": "Texas Rangers",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 50,
+        "power": 30,
+        "speed": 55,
+        "fielding": 35,
+        "arm": 55,
+        "discipline": 60
+      },
+      "stats": {
+        "avg": ".251",
+        "hr": 10,
+        "rbi": 35,
+        "sb": 12,
+        "ops": ".701"
+      }
+    },
+    {
+      "id": "663616",
+      "name": "Trevor Larnach",
+      "team": "Minnesota Twins",
+      "position": "DH",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 40,
+        "speed": 30,
+        "fielding": 50,
+        "arm": 60,
+        "discipline": 55
+      },
+      "stats": {
+        "avg": ".250",
+        "hr": 17,
+        "rbi": 60,
+        "sb": 4,
+        "ops": ".727"
+      }
+    },
+    {
+      "id": "592206",
+      "name": "Nick Castellanos",
+      "team": "Philadelphia Phillies",
+      "position": "RF",
+      "type": "hitter",
+      "grades": {
+        "contact": 40,
+        "power": 40,
+        "speed": 50,
+        "fielding": 25,
+        "arm": 50,
+        "discipline": 25
+      },
+      "stats": {
+        "avg": ".250",
+        "hr": 17,
+        "rbi": 72,
+        "sb": 4,
+        "ops": ".694"
+      }
+    },
+    {
+      "id": "676572",
+      "name": "Eric Wagaman",
+      "team": "Miami Marlins",
+      "position": "1B",
+      "type": "hitter",
+      "grades": {
+        "contact": 50,
+        "power": 35,
+        "speed": 40,
+        "fielding": 45,
+        "arm": 30,
+        "discipline": 35
+      },
+      "stats": {
+        "avg": ".250",
+        "hr": 9,
+        "rbi": 53,
+        "sb": 4,
+        "ops": ".674"
+      }
+    },
+    {
+      "id": "678882",
+      "name": "Ceddanne Rafaela",
+      "team": "Boston Red Sox",
+      "position": "CF",
+      "type": "hitter",
+      "grades": {
+        "contact": 40,
+        "power": 40,
+        "speed": 75,
+        "fielding": 80,
+        "arm": 75,
+        "discipline": 25
+      },
+      "stats": {
+        "avg": ".249",
+        "hr": 16,
+        "rbi": 63,
+        "sb": 20,
+        "ops": ".709"
+      }
+    },
+    {
+      "id": "671739",
+      "name": "Michael Harris II",
+      "team": "Atlanta Braves",
+      "position": "CF",
+      "type": "hitter",
+      "grades": {
+        "contact": 55,
+        "power": 45,
+        "speed": 70,
+        "fielding": 70,
+        "arm": 75,
+        "discipline": 20
+      },
+      "stats": {
+        "avg": ".249",
+        "hr": 20,
+        "rbi": 86,
+        "sb": 20,
+        "ops": ".677"
+      }
+    },
+    {
+      "id": "666971",
+      "name": "Lourdes Gurriel Jr.",
+      "team": "Arizona Diamondbacks",
+      "position": "LF",
+      "type": "hitter",
+      "grades": {
+        "contact": 55,
+        "power": 50,
+        "speed": 45,
+        "fielding": 40,
+        "arm": 65,
+        "discipline": 30
+      },
+      "stats": {
+        "avg": ".248",
+        "hr": 19,
+        "rbi": 80,
+        "sb": 10,
+        "ops": ".713"
+      }
+    },
+    {
+      "id": "691718",
+      "name": "Pete Crow-Armstrong",
+      "team": "Chicago Cubs",
+      "position": "CF",
+      "type": "hitter",
+      "grades": {
+        "contact": 40,
+        "power": 70,
+        "speed": 80,
+        "fielding": 80,
+        "arm": 75,
+        "discipline": 20
+      },
+      "stats": {
+        "avg": ".247",
+        "hr": 31,
+        "rbi": 95,
+        "sb": 35,
+        "ops": ".768"
+      }
+    },
+    {
+      "id": "663728",
+      "name": "Cal Raleigh",
+      "team": "Seattle Mariners",
+      "position": "C",
+      "type": "hitter",
+      "grades": {
+        "contact": 30,
+        "power": 80,
+        "speed": 30,
+        "fielding": 50,
+        "arm": 50,
+        "discipline": 75
+      },
+      "stats": {
+        "avg": ".247",
+        "hr": 60,
+        "rbi": 125,
+        "sb": 14,
+        "ops": ".948"
+      }
+    },
+    {
+      "id": "606192",
+      "name": "Teoscar Hernández",
+      "team": "Los Angeles Dodgers",
+      "position": "RF",
+      "type": "hitter",
+      "grades": {
+        "contact": 40,
+        "power": 60,
+        "speed": 55,
+        "fielding": 25,
+        "arm": 55,
+        "discipline": 25
+      },
+      "stats": {
+        "avg": ".247",
+        "hr": 25,
+        "rbi": 89,
+        "sb": 5,
+        "ops": ".738"
+      }
+    },
+    {
+      "id": "672640",
+      "name": "Otto Lopez",
+      "team": "Miami Marlins",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 60,
+        "power": 40,
+        "speed": 65,
+        "fielding": 75,
+        "arm": 45,
+        "discipline": 40
+      },
+      "stats": {
+        "avg": ".246",
+        "hr": 15,
+        "rbi": 77,
+        "sb": 15,
+        "ops": ".673"
+      }
+    },
+    {
+      "id": "630105",
+      "name": "Jake Cronenworth",
+      "team": "San Diego Padres",
+      "position": "2B",
+      "type": "hitter",
+      "grades": {
+        "contact": 35,
+        "power": 30,
+        "speed": 55,
+        "fielding": 55,
+        "arm": 35,
+        "discipline": 75
+      },
+      "stats": {
+        "avg": ".246",
+        "hr": 11,
+        "rbi": 59,
+        "sb": 3,
+        "ops": ".744"
+      }
+    },
+    {
+      "id": "668804",
+      "name": "Bryan Reynolds",
+      "team": "Pittsburgh Pirates",
+      "position": "RF",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 45,
+        "speed": 55,
+        "fielding": 45,
+        "arm": 60,
+        "discipline": 50
+      },
+      "stats": {
+        "avg": ".245",
+        "hr": 16,
+        "rbi": 73,
+        "sb": 3,
+        "ops": ".720"
+      }
+    },
+    {
+      "id": "673548",
+      "name": "Seiya Suzuki",
+      "team": "Chicago Cubs",
+      "position": "DH",
+      "type": "hitter",
+      "grades": {
+        "contact": 40,
+        "power": 70,
+        "speed": 60,
+        "fielding": 50,
+        "arm": 75,
+        "discipline": 65
+      },
+      "stats": {
+        "avg": ".245",
+        "hr": 32,
+        "rbi": 103,
+        "sb": 5,
+        "ops": ".804"
+      }
+    },
+    {
+      "id": "621020",
+      "name": "Dansby Swanson",
+      "team": "Chicago Cubs",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 60,
+        "speed": 70,
+        "fielding": 60,
+        "arm": 30,
+        "discipline": 40
+      },
+      "stats": {
+        "avg": ".244",
+        "hr": 24,
+        "rbi": 77,
+        "sb": 20,
+        "ops": ".717"
+      }
+    },
+    {
+      "id": "680718",
+      "name": "Addison Barger",
+      "team": "Toronto Blue Jays",
+      "position": "3B",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 60,
+        "speed": 50,
+        "fielding": 40,
+        "arm": 75,
+        "discipline": 40
+      },
+      "stats": {
+        "avg": ".243",
+        "hr": 21,
+        "rbi": 74,
+        "sb": 4,
+        "ops": ".755"
+      }
+    },
+    {
+      "id": "664023",
+      "name": "Ian Happ",
+      "team": "Chicago Cubs",
+      "position": "LF",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 55,
+        "speed": 45,
+        "fielding": 55,
+        "arm": 70,
+        "discipline": 75
+      },
+      "stats": {
+        "avg": ".243",
+        "hr": 23,
+        "rbi": 79,
+        "sb": 6,
+        "ops": ".762"
+      }
+    },
+    {
+      "id": "665862",
+      "name": "Jazz Chisholm Jr.",
+      "team": "New York Yankees",
+      "position": "2B",
+      "type": "hitter",
+      "grades": {
+        "contact": 30,
+        "power": 70,
+        "speed": 60,
+        "fielding": 65,
+        "arm": 45,
+        "discipline": 65
+      },
+      "stats": {
+        "avg": ".242",
+        "hr": 31,
+        "rbi": 80,
+        "sb": 31,
+        "ops": ".813"
+      }
+    },
+    {
+      "id": "702616",
+      "name": "Jackson Holliday",
+      "team": "Baltimore Orioles",
+      "position": "2B",
+      "type": "hitter",
+      "grades": {
+        "contact": 40,
+        "power": 35,
+        "speed": 70,
+        "fielding": 30,
+        "arm": 45,
+        "discipline": 50
+      },
+      "stats": {
+        "avg": ".242",
+        "hr": 17,
+        "rbi": 55,
+        "sb": 17,
+        "ops": ".689"
+      }
+    },
+    {
+      "id": "694671",
+      "name": "Wyatt Langford",
+      "team": "Texas Rangers",
+      "position": "LF",
+      "type": "hitter",
+      "grades": {
+        "contact": 35,
+        "power": 60,
+        "speed": 75,
+        "fielding": 75,
+        "arm": 75,
+        "discipline": 75
+      },
+      "stats": {
+        "avg": ".241",
+        "hr": 22,
+        "rbi": 62,
+        "sb": 22,
+        "ops": ".775"
+      }
+    },
+    {
+      "id": "645277",
+      "name": "Ozzie Albies",
+      "team": "Atlanta Braves",
+      "position": "2B",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 30,
+        "speed": 50,
+        "fielding": 40,
+        "arm": 25,
+        "discipline": 50
+      },
+      "stats": {
+        "avg": ".240",
+        "hr": 16,
+        "rbi": 74,
+        "sb": 14,
+        "ops": ".671"
+      }
+    },
+    {
+      "id": "656941",
+      "name": "Kyle Schwarber",
+      "team": "Philadelphia Phillies",
+      "position": "DH",
+      "type": "hitter",
+      "grades": {
+        "contact": 35,
+        "power": 80,
+        "speed": 30,
+        "fielding": 50,
+        "arm": 50,
+        "discipline": 80
+      },
+      "stats": {
+        "avg": ".240",
+        "hr": 56,
+        "rbi": 132,
+        "sb": 10,
+        "ops": ".928"
+      }
+    },
+    {
+      "id": "679529",
+      "name": "Spencer Torkelson",
+      "team": "Detroit Tigers",
+      "position": "1B",
+      "type": "hitter",
+      "grades": {
+        "contact": 30,
+        "power": 60,
+        "speed": 35,
+        "fielding": 45,
+        "arm": 20,
+        "discipline": 65
+      },
+      "stats": {
+        "avg": ".240",
+        "hr": 31,
+        "rbi": 78,
+        "sb": 2,
+        "ops": ".789"
+      }
+    },
+    {
+      "id": "457705",
+      "name": "Andrew McCutchen",
+      "team": "Pittsburgh Pirates",
+      "position": "DH",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 35,
+        "speed": 40,
+        "fielding": 50,
+        "arm": 50,
+        "discipline": 70
+      },
+      "stats": {
+        "avg": ".239",
+        "hr": 13,
+        "rbi": 57,
+        "sb": 1,
+        "ops": ".700"
+      }
+    },
+    {
+      "id": "668227",
+      "name": "Randy Arozarena",
+      "team": "Seattle Mariners",
+      "position": "LF",
+      "type": "hitter",
+      "grades": {
+        "contact": 30,
+        "power": 50,
+        "speed": 60,
+        "fielding": 35,
+        "arm": 55,
+        "discipline": 55
+      },
+      "stats": {
+        "avg": ".238",
+        "hr": 27,
+        "rbi": 76,
+        "sb": 31,
+        "ops": ".760"
+      }
+    },
+    {
+      "id": "668715",
+      "name": "Spencer Steer",
+      "team": "Cincinnati Reds",
+      "position": "1B",
+      "type": "hitter",
+      "grades": {
+        "contact": 30,
+        "power": 40,
+        "speed": 60,
+        "fielding": 60,
+        "arm": 45,
+        "discipline": 55
+      },
+      "stats": {
+        "avg": ".238",
+        "hr": 21,
+        "rbi": 75,
+        "sb": 7,
+        "ops": ".723"
+      }
+    },
+    {
+      "id": "572233",
+      "name": "Christian Walker",
+      "team": "Houston Astros",
+      "position": "1B",
+      "type": "hitter",
+      "grades": {
+        "contact": 30,
+        "power": 55,
+        "speed": 30,
+        "fielding": 55,
+        "arm": 25,
+        "discipline": 35
+      },
+      "stats": {
+        "avg": ".238",
+        "hr": 27,
+        "rbi": 88,
+        "sb": 2,
+        "ops": ".718"
+      }
+    },
+    {
+      "id": "650859",
+      "name": "Luis Rengifo",
+      "team": "Los Angeles Angels",
+      "position": "3B",
+      "type": "hitter",
+      "grades": {
+        "contact": 50,
+        "power": 25,
+        "speed": 50,
+        "fielding": 40,
+        "arm": 45,
+        "discipline": 30
+      },
+      "stats": {
+        "avg": ".238",
+        "hr": 9,
+        "rbi": 43,
+        "sb": 10,
+        "ops": ".622"
+      }
+    },
+    {
+      "id": "605137",
+      "name": "Josh Bell",
+      "team": "Washington Nationals",
+      "position": "DH",
+      "type": "hitter",
+      "grades": {
+        "contact": 50,
+        "power": 65,
+        "speed": 20,
+        "fielding": 50,
+        "arm": 20,
+        "discipline": 65
+      },
+      "stats": {
+        "avg": ".237",
+        "hr": 22,
+        "rbi": 63,
+        "sb": 0,
+        "ops": ".742"
+      }
+    },
+    {
+      "id": "521692",
+      "name": "Salvador Perez",
+      "team": "Kansas City Royals",
+      "position": "C",
+      "type": "hitter",
+      "grades": {
+        "contact": 50,
+        "power": 70,
+        "speed": 20,
+        "fielding": 50,
+        "arm": 20,
+        "discipline": 20
+      },
+      "stats": {
+        "avg": ".236",
+        "hr": 30,
+        "rbi": 100,
+        "sb": 0,
+        "ops": ".730"
+      }
+    },
+    {
+      "id": "686797",
+      "name": "Brooks Lee",
+      "team": "Minnesota Twins",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 40,
+        "power": 35,
+        "speed": 30,
+        "fielding": 40,
+        "arm": 35,
+        "discipline": 30
+      },
+      "stats": {
+        "avg": ".236",
+        "hr": 16,
+        "rbi": 64,
+        "sb": 3,
+        "ops": ".655"
+      }
+    },
+    {
+      "id": "666176",
+      "name": "Jo Adell",
+      "team": "Los Angeles Angels",
+      "position": "CF",
+      "type": "hitter",
+      "grades": {
+        "contact": 40,
+        "power": 75,
+        "speed": 55,
+        "fielding": 25,
+        "arm": 60,
+        "discipline": 30
+      },
+      "stats": {
+        "avg": ".236",
+        "hr": 37,
+        "rbi": 98,
+        "sb": 5,
+        "ops": ".778"
+      }
+    },
+    {
+      "id": "663647",
+      "name": "Ke'Bryan Hayes",
+      "team": "Cincinnati Reds",
+      "position": "3B",
+      "type": "hitter",
+      "grades": {
+        "contact": 40,
+        "power": 25,
+        "speed": 50,
+        "fielding": 80,
+        "arm": 25,
+        "discipline": 35
+      },
+      "stats": {
+        "avg": ".235",
+        "hr": 5,
+        "rbi": 49,
+        "sb": 12,
+        "ops": ".596"
+      }
+    },
+    {
+      "id": "663757",
+      "name": "Trent Grisham",
+      "team": "New York Yankees",
+      "position": "CF",
+      "type": "hitter",
+      "grades": {
+        "contact": 40,
+        "power": 75,
+        "speed": 40,
+        "fielding": 45,
+        "arm": 60,
+        "discipline": 75
+      },
+      "stats": {
+        "avg": ".235",
+        "hr": 34,
+        "rbi": 74,
+        "sb": 3,
+        "ops": ".812"
+      }
+    },
+    {
+      "id": "678246",
+      "name": "Miguel Vargas",
+      "team": "Chicago White Sox",
+      "position": "3B",
+      "type": "hitter",
+      "grades": {
+        "contact": 40,
+        "power": 40,
+        "speed": 55,
+        "fielding": 30,
+        "arm": 35,
+        "discipline": 60
+      },
+      "stats": {
+        "avg": ".234",
+        "hr": 16,
+        "rbi": 60,
+        "sb": 6,
+        "ops": ".717"
+      }
+    },
+    {
+      "id": "700932",
+      "name": "Kyle Manzardo",
+      "team": "Cleveland Guardians",
+      "position": "DH",
+      "type": "hitter",
+      "grades": {
+        "contact": 30,
+        "power": 65,
+        "speed": 25,
+        "fielding": 50,
+        "arm": 20,
+        "discipline": 55
+      },
+      "stats": {
+        "avg": ".234",
+        "hr": 27,
+        "rbi": 70,
+        "sb": 2,
+        "ops": ".768"
+      }
+    },
+    {
+      "id": "663457",
+      "name": "Lars Nootbaar",
+      "team": "St. Louis Cardinals",
+      "position": "LF",
+      "type": "hitter",
+      "grades": {
+        "contact": 35,
+        "power": 35,
+        "speed": 45,
+        "fielding": 50,
+        "arm": 70,
+        "discipline": 65
+      },
+      "stats": {
+        "avg": ".234",
+        "hr": 13,
+        "rbi": 48,
+        "sb": 4,
+        "ops": ".686"
+      }
+    },
+    {
+      "id": "671732",
+      "name": "Lawrence Butler",
+      "team": "Athletics",
+      "position": "RF",
+      "type": "hitter",
+      "grades": {
+        "contact": 25,
+        "power": 45,
+        "speed": 45,
+        "fielding": 60,
+        "arm": 70,
+        "discipline": 55
+      },
+      "stats": {
+        "avg": ".234",
+        "hr": 21,
+        "rbi": 63,
+        "sb": 22,
+        "ops": ".710"
+      }
+    },
+    {
+      "id": "663697",
+      "name": "Jonathan India",
+      "team": "Kansas City Royals",
+      "position": "2B",
+      "type": "hitter",
+      "grades": {
+        "contact": 40,
+        "power": 30,
+        "speed": 55,
+        "fielding": 20,
+        "arm": 40,
+        "discipline": 60
+      },
+      "stats": {
+        "avg": ".233",
+        "hr": 9,
+        "rbi": 45,
+        "sb": 0,
+        "ops": ".669"
+      }
+    },
+    {
+      "id": "686668",
+      "name": "Brenton Doyle",
+      "team": "Colorado Rockies",
+      "position": "CF",
+      "type": "hitter",
+      "grades": {
+        "contact": 30,
+        "power": 40,
+        "speed": 75,
+        "fielding": 70,
+        "arm": 80,
+        "discipline": 30
+      },
+      "stats": {
+        "avg": ".233",
+        "hr": 15,
+        "rbi": 57,
+        "sb": 18,
+        "ops": ".650"
+      }
+    },
+    {
+      "id": "573262",
+      "name": "Mike Yastrzemski",
+      "team": "Kansas City Royals",
+      "position": "RF",
+      "type": "hitter",
+      "grades": {
+        "contact": 35,
+        "power": 45,
+        "speed": 40,
+        "fielding": 40,
+        "arm": 60,
+        "discipline": 75
+      },
+      "stats": {
+        "avg": ".233",
+        "hr": 17,
+        "rbi": 46,
+        "sb": 7,
+        "ops": ".736"
+      }
+    },
+    {
+      "id": "545361",
+      "name": "Mike Trout",
+      "team": "Los Angeles Angels",
+      "position": "DH",
+      "type": "hitter",
+      "grades": {
+        "contact": 25,
+        "power": 65,
+        "speed": 55,
+        "fielding": 50,
+        "arm": 55,
+        "discipline": 80
+      },
+      "stats": {
+        "avg": ".232",
+        "hr": 26,
+        "rbi": 64,
+        "sb": 2,
+        "ops": ".798"
+      }
+    },
+    {
+      "id": "542303",
+      "name": "Marcell Ozuna",
+      "team": "Atlanta Braves",
+      "position": "DH",
+      "type": "hitter",
+      "grades": {
+        "contact": 30,
+        "power": 50,
+        "speed": 25,
+        "fielding": 50,
+        "arm": 50,
+        "discipline": 80
+      },
+      "stats": {
+        "avg": ".232",
+        "hr": 21,
+        "rbi": 68,
+        "sb": 0,
+        "ops": ".755"
+      }
+    },
+    {
+      "id": "656305",
+      "name": "Matt Chapman",
+      "team": "San Francisco Giants",
+      "position": "3B",
+      "type": "hitter",
+      "grades": {
+        "contact": 35,
+        "power": 50,
+        "speed": 60,
+        "fielding": 60,
+        "arm": 50,
+        "discipline": 75
+      },
+      "stats": {
+        "avg": ".231",
+        "hr": 21,
+        "rbi": 61,
+        "sb": 9,
+        "ops": ".770"
+      }
+    },
+    {
+      "id": "682663",
+      "name": "Agustín Ramírez",
+      "team": "Miami Marlins",
+      "position": "C",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 60,
+        "speed": 45,
+        "fielding": 50,
+        "arm": 50,
+        "discipline": 30
+      },
+      "stats": {
+        "avg": ".231",
+        "hr": 21,
+        "rbi": 67,
+        "sb": 16,
+        "ops": ".700"
+      }
+    },
+    {
+      "id": "687401",
+      "name": "Joey Ortiz",
+      "team": "Milwaukee Brewers",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 45,
+        "power": 20,
+        "speed": 70,
+        "fielding": 75,
+        "arm": 60,
+        "discipline": 25
+      },
+      "stats": {
+        "avg": ".230",
+        "hr": 7,
+        "rbi": 45,
+        "sb": 14,
+        "ops": ".593"
+      }
+    },
+    {
+      "id": "543760",
+      "name": "Marcus Semien",
+      "team": "Texas Rangers",
+      "position": "2B",
+      "type": "hitter",
+      "grades": {
+        "contact": 40,
+        "power": 35,
+        "speed": 65,
+        "fielding": 70,
+        "arm": 30,
+        "discipline": 55
+      },
+      "stats": {
+        "avg": ".230",
+        "hr": 15,
+        "rbi": 62,
+        "sb": 11,
+        "ops": ".669"
+      }
+    },
+    {
+      "id": "621493",
+      "name": "Taylor Ward",
+      "team": "Los Angeles Angels",
+      "position": "LF",
+      "type": "hitter",
+      "grades": {
+        "contact": 25,
+        "power": 65,
+        "speed": 50,
+        "fielding": 55,
+        "arm": 70,
+        "discipline": 65
+      },
+      "stats": {
+        "avg": ".228",
+        "hr": 36,
+        "rbi": 103,
+        "sb": 4,
+        "ops": ".792"
+      }
+    },
+    {
+      "id": "553993",
+      "name": "Eugenio Suárez",
+      "team": "Seattle Mariners",
+      "position": "3B",
+      "type": "hitter",
+      "grades": {
+        "contact": 20,
+        "power": 70,
+        "speed": 30,
+        "fielding": 30,
+        "arm": 40,
+        "discipline": 40
+      },
+      "stats": {
+        "avg": ".228",
+        "hr": 49,
+        "rbi": 118,
+        "sb": 4,
+        "ops": ".824"
+      }
+    },
+    {
+      "id": "663993",
+      "name": "Nathaniel Lowe",
+      "team": "Boston Red Sox",
+      "position": "1B",
+      "type": "hitter",
+      "grades": {
+        "contact": 25,
+        "power": 35,
+        "speed": 30,
+        "fielding": 35,
+        "arm": 25,
+        "discipline": 65
+      },
+      "stats": {
+        "avg": ".228",
+        "hr": 18,
+        "rbi": 84,
+        "sb": 1,
+        "ops": ".688"
+      }
+    },
+    {
+      "id": "666969",
+      "name": "Adolis García",
+      "team": "Texas Rangers",
+      "position": "RF",
+      "type": "hitter",
+      "grades": {
+        "contact": 30,
+        "power": 50,
+        "speed": 45,
+        "fielding": 55,
+        "arm": 75,
+        "discipline": 25
+      },
+      "stats": {
+        "avg": ".227",
+        "hr": 19,
+        "rbi": 75,
+        "sb": 13,
+        "ops": ".665"
+      }
+    },
+    {
+      "id": "642715",
+      "name": "Willy Adames",
+      "team": "San Francisco Giants",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 25,
+        "power": 55,
+        "speed": 60,
+        "fielding": 65,
+        "arm": 50,
+        "discipline": 70
+      },
+      "stats": {
+        "avg": ".225",
+        "hr": 30,
+        "rbi": 87,
+        "sb": 12,
+        "ops": ".739"
+      }
+    },
+    {
+      "id": "680574",
+      "name": "Matt McLain",
+      "team": "Cincinnati Reds",
+      "position": "2B",
+      "type": "hitter",
+      "grades": {
+        "contact": 20,
+        "power": 30,
+        "speed": 70,
+        "fielding": 60,
+        "arm": 40,
+        "discipline": 60
+      },
+      "stats": {
+        "avg": ".220",
+        "hr": 15,
+        "rbi": 50,
+        "sb": 18,
+        "ops": ".643"
+      }
+    },
+    {
+      "id": "641857",
+      "name": "Ryan McMahon",
+      "team": "New York Yankees",
+      "position": "3B",
+      "type": "hitter",
+      "grades": {
+        "contact": 20,
+        "power": 45,
+        "speed": 40,
+        "fielding": 70,
+        "arm": 40,
+        "discipline": 70
+      },
+      "stats": {
+        "avg": ".214",
+        "hr": 20,
+        "rbi": 53,
+        "sb": 3,
+        "ops": ".693"
+      }
+    },
+    {
+      "id": "683011",
+      "name": "Anthony Volpe",
+      "team": "New York Yankees",
+      "position": "SS",
+      "type": "hitter",
+      "grades": {
+        "contact": 25,
+        "power": 45,
+        "speed": 65,
+        "fielding": 30,
+        "arm": 35,
+        "discipline": 40
+      },
+      "stats": {
+        "avg": ".212",
+        "hr": 19,
+        "rbi": 72,
+        "sb": 18,
+        "ops": ".663"
+      }
+    },
+    {
+      "id": "665833",
+      "name": "Oneil Cruz",
+      "team": "Pittsburgh Pirates",
+      "position": "CF",
+      "type": "hitter",
+      "grades": {
+        "contact": 20,
+        "power": 50,
+        "speed": 75,
+        "fielding": 55,
+        "arm": 80,
+        "discipline": 70
+      },
+      "stats": {
+        "avg": ".200",
+        "hr": 20,
+        "rbi": 61,
+        "sb": 38,
+        "ops": ".676"
+      }
+    }
+  ],
+  "pitchers": [
+    {
+      "id": "694973",
+      "name": "Paul Skenes",
+      "team": "Pittsburgh Pirates",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 80,
+        "movement": 80,
+        "control": 65,
+        "stamina": 65,
+        "deception": 75,
+        "groundball": 60
+      },
+      "stats": {
+        "era": "1.97",
+        "whip": "0.95",
+        "so": 216,
+        "ip": "187.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "669373",
+      "name": "Tarik Skubal",
+      "team": "Detroit Tigers",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 75,
+        "movement": 80,
+        "control": 80,
+        "stamina": 80,
+        "deception": 80,
+        "groundball": 55
+      },
+      "stats": {
+        "era": "2.21",
+        "whip": "0.89",
+        "so": 241,
+        "ip": "195.1",
+        "saves": 0
+      }
+    },
+    {
+      "id": "686613",
+      "name": "Hunter Brown",
+      "team": "Houston Astros",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 70,
+        "movement": 75,
+        "control": 45,
+        "stamina": 70,
+        "deception": 70,
+        "groundball": 65
+      },
+      "stats": {
+        "era": "2.43",
+        "whip": "1.03",
+        "so": 206,
+        "ip": "185.1",
+        "saves": 0
+      }
+    },
+    {
+      "id": "808967",
+      "name": "Yoshinobu Yamamoto",
+      "team": "Los Angeles Dodgers",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 60,
+        "movement": 80,
+        "control": 40,
+        "stamina": 55,
+        "deception": 75,
+        "groundball": 70
+      },
+      "stats": {
+        "era": "2.49",
+        "whip": "0.99",
+        "so": 201,
+        "ip": "173.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "650911",
+      "name": "Cristopher Sánchez",
+      "team": "Philadelphia Phillies",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 60,
+        "movement": 70,
+        "control": 75,
+        "stamina": 80,
+        "deception": 60,
+        "groundball": 75
+      },
+      "stats": {
+        "era": "2.50",
+        "whip": "1.06",
+        "so": 212,
+        "ip": "202.0",
+        "saves": 0
+      }
+    },
+    {
+      "id": "676979",
+      "name": "Garrett Crochet",
+      "team": "Boston Red Sox",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 70,
+        "movement": 75,
+        "control": 70,
+        "stamina": 80,
+        "deception": 80,
+        "groundball": 65
+      },
+      "stats": {
+        "era": "2.59",
+        "whip": "1.03",
+        "so": 255,
+        "ip": "205.1",
+        "saves": 0
+      }
+    },
+    {
+      "id": "642547",
+      "name": "Freddy Peralta",
+      "team": "Milwaukee Brewers",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 55,
+        "movement": 65,
+        "control": 30,
+        "stamina": 45,
+        "deception": 75,
+        "groundball": 35
+      },
+      "stats": {
+        "era": "2.70",
+        "whip": "1.08",
+        "so": 204,
+        "ip": "176.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "608331",
+      "name": "Max Fried",
+      "team": "New York Yankees",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 65,
+        "movement": 65,
+        "control": 50,
+        "stamina": 75,
+        "deception": 50,
+        "groundball": 70
+      },
+      "stats": {
+        "era": "2.86",
+        "whip": "1.10",
+        "so": 189,
+        "ip": "195.1",
+        "saves": 0
+      }
+    },
+    {
+      "id": "671096",
+      "name": "Andrew Abbott",
+      "team": "Cincinnati Reds",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 35,
+        "movement": 65,
+        "control": 65,
+        "stamina": 45,
+        "deception": 45,
+        "groundball": 20
+      },
+      "stats": {
+        "era": "2.87",
+        "whip": "1.15",
+        "so": 149,
+        "ip": "166.1",
+        "saves": 0
+      }
+    },
+    {
+      "id": "601713",
+      "name": "Nick Pivetta",
+      "team": "San Diego Padres",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 45,
+        "movement": 60,
+        "control": 60,
+        "stamina": 65,
+        "deception": 60,
+        "groundball": 25
+      },
+      "stats": {
+        "era": "2.87",
+        "whip": "0.99",
+        "so": 190,
+        "ip": "181.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "693433",
+      "name": "Bryan Woo",
+      "team": "Seattle Mariners",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 65,
+        "movement": 75,
+        "control": 80,
+        "stamina": 75,
+        "deception": 65,
+        "groundball": 45
+      },
+      "stats": {
+        "era": "2.94",
+        "whip": "0.93",
+        "so": 198,
+        "ip": "186.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "594798",
+      "name": "Jacob deGrom",
+      "team": "Texas Rangers",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 75,
+        "movement": 75,
+        "control": 75,
+        "stamina": 55,
+        "deception": 65,
+        "groundball": 35
+      },
+      "stats": {
+        "era": "2.97",
+        "whip": "0.92",
+        "so": 185,
+        "ip": "172.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "668909",
+      "name": "Gavin Williams",
+      "team": "Cleveland Guardians",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 70,
+        "movement": 35,
+        "control": 25,
+        "stamina": 40,
+        "deception": 60,
+        "groundball": 60
+      },
+      "stats": {
+        "era": "3.06",
+        "whip": "1.27",
+        "so": 173,
+        "ip": "167.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "607074",
+      "name": "Carlos Rodón",
+      "team": "New York Yankees",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 50,
+        "movement": 70,
+        "control": 35,
+        "stamina": 70,
+        "deception": 60,
+        "groundball": 50
+      },
+      "stats": {
+        "era": "3.09",
+        "whip": "1.05",
+        "so": 203,
+        "ip": "195.1",
+        "saves": 0
+      }
+    },
+    {
+      "id": "571510",
+      "name": "Matthew Boyd",
+      "team": "Chicago Cubs",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 40,
+        "movement": 60,
+        "control": 70,
+        "stamina": 60,
+        "deception": 40,
+        "groundball": 30
+      },
+      "stats": {
+        "era": "3.21",
+        "whip": "1.09",
+        "so": 154,
+        "ip": "179.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "657277",
+      "name": "Logan Webb",
+      "team": "San Francisco Giants",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 35,
+        "movement": 55,
+        "control": 70,
+        "stamina": 75,
+        "deception": 70,
+        "groundball": 75
+      },
+      "stats": {
+        "era": "3.22",
+        "whip": "1.24",
+        "so": 224,
+        "ip": "207.0",
+        "saves": 0
+      }
+    },
+    {
+      "id": "678394",
+      "name": "Brayan Bello",
+      "team": "Boston Red Sox",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 60,
+        "movement": 35,
+        "control": 35,
+        "stamina": 50,
+        "deception": 30,
+        "groundball": 70
+      },
+      "stats": {
+        "era": "3.35",
+        "whip": "1.24",
+        "so": 124,
+        "ip": "166.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "657746",
+      "name": "Joe Ryan",
+      "team": "Minnesota Twins",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 45,
+        "movement": 65,
+        "control": 70,
+        "stamina": 45,
+        "deception": 70,
+        "groundball": 20
+      },
+      "stats": {
+        "era": "3.42",
+        "whip": "1.04",
+        "so": 194,
+        "ip": "171.0",
+        "saves": 0
+      }
+    },
+    {
+      "id": "518876",
+      "name": "Merrill Kelly",
+      "team": "Texas Rangers",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 30,
+        "movement": 45,
+        "control": 60,
+        "stamina": 60,
+        "deception": 45,
+        "groundball": 55
+      },
+      "stats": {
+        "era": "3.52",
+        "whip": "1.11",
+        "so": 167,
+        "ip": "184.0",
+        "saves": 0
+      }
+    },
+    {
+      "id": "605280",
+      "name": "Clay Holmes",
+      "team": "New York Mets",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 45,
+        "movement": 35,
+        "control": 30,
+        "stamina": 25,
+        "deception": 30,
+        "groundball": 75
+      },
+      "stats": {
+        "era": "3.53",
+        "whip": "1.30",
+        "so": 129,
+        "ip": "165.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "622491",
+      "name": "Luis Castillo",
+      "team": "Seattle Mariners",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 60,
+        "movement": 50,
+        "control": 65,
+        "stamina": 55,
+        "deception": 45,
+        "groundball": 45
+      },
+      "stats": {
+        "era": "3.54",
+        "whip": "1.18",
+        "so": 162,
+        "ip": "180.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "592332",
+      "name": "Kevin Gausman",
+      "team": "Toronto Blue Jays",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 55,
+        "movement": 60,
+        "control": 65,
+        "stamina": 70,
+        "deception": 55,
+        "groundball": 25
+      },
+      "stats": {
+        "era": "3.59",
+        "whip": "1.06",
+        "so": 189,
+        "ip": "193.0",
+        "saves": 0
+      }
+    },
+    {
+      "id": "592662",
+      "name": "Robbie Ray",
+      "team": "San Francisco Giants",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 50,
+        "movement": 60,
+        "control": 30,
+        "stamina": 55,
+        "deception": 60,
+        "groundball": 25
+      },
+      "stats": {
+        "era": "3.65",
+        "whip": "1.21",
+        "so": 186,
+        "ip": "182.1",
+        "saves": 0
+      }
+    },
+    {
+      "id": "664285",
+      "name": "Framber Valdez",
+      "team": "Houston Astros",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 65,
+        "movement": 50,
+        "control": 40,
+        "stamina": 75,
+        "deception": 55,
+        "groundball": 80
+      },
+      "stats": {
+        "era": "3.66",
+        "whip": "1.24",
+        "so": 187,
+        "ip": "192.0",
+        "saves": 0
+      }
+    },
+    {
+      "id": "641793",
+      "name": "Zack Littell",
+      "team": "Cincinnati Reds",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 25,
+        "movement": 45,
+        "control": 80,
+        "stamina": 65,
+        "deception": 25,
+        "groundball": 40
+      },
+      "stats": {
+        "era": "3.81",
+        "whip": "1.10",
+        "so": 130,
+        "ip": "186.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "608379",
+      "name": "Michael Wacha",
+      "team": "Kansas City Royals",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 40,
+        "movement": 45,
+        "control": 55,
+        "stamina": 45,
+        "deception": 25,
+        "groundball": 30
+      },
+      "stats": {
+        "era": "3.86",
+        "whip": "1.22",
+        "so": 126,
+        "ip": "172.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "686752",
+      "name": "Ryan Pepiot",
+      "team": "Tampa Bay Rays",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 60,
+        "movement": 55,
+        "control": 40,
+        "stamina": 40,
+        "deception": 55,
+        "groundball": 35
+      },
+      "stats": {
+        "era": "3.86",
+        "whip": "1.16",
+        "so": 167,
+        "ip": "167.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "666200",
+      "name": "Jesús Luzardo",
+      "team": "Philadelphia Phillies",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 70,
+        "movement": 65,
+        "control": 50,
+        "stamina": 60,
+        "deception": 75,
+        "groundball": 50
+      },
+      "stats": {
+        "era": "3.92",
+        "whip": "1.22",
+        "so": 216,
+        "ip": "183.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "605135",
+      "name": "Chris Bassitt",
+      "team": "Toronto Blue Jays",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 25,
+        "movement": 35,
+        "control": 50,
+        "stamina": 35,
+        "deception": 55,
+        "groundball": 70
+      },
+      "stats": {
+        "era": "3.96",
+        "whip": "1.33",
+        "so": 166,
+        "ip": "170.1",
+        "saves": 0
+      }
+    },
+    {
+      "id": "579328",
+      "name": "Yusei Kikuchi",
+      "team": "Los Angeles Angels",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 55,
+        "movement": 30,
+        "control": 30,
+        "stamina": 45,
+        "deception": 55,
+        "groundball": 35
+      },
+      "stats": {
+        "era": "3.99",
+        "whip": "1.42",
+        "so": 174,
+        "ip": "178.1",
+        "saves": 0
+      }
+    },
+    {
+      "id": "663903",
+      "name": "Brady Singer",
+      "team": "Cincinnati Reds",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 25,
+        "movement": 40,
+        "control": 35,
+        "stamina": 35,
+        "deception": 50,
+        "groundball": 45
+      },
+      "stats": {
+        "era": "4.03",
+        "whip": "1.24",
+        "so": 163,
+        "ip": "169.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "605488",
+      "name": "Jeffrey Springs",
+      "team": "Athletics",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 20,
+        "movement": 40,
+        "control": 45,
+        "stamina": 40,
+        "deception": 35,
+        "groundball": 20
+      },
+      "stats": {
+        "era": "4.11",
+        "whip": "1.21",
+        "so": 138,
+        "ip": "171.0",
+        "saves": 0
+      }
+    },
+    {
+      "id": "621244",
+      "name": "José Berríos",
+      "team": "Toronto Blue Jays",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 35,
+        "movement": 30,
+        "control": 45,
+        "stamina": 35,
+        "deception": 35,
+        "groundball": 50
+      },
+      "stats": {
+        "era": "4.17",
+        "whip": "1.30",
+        "so": 138,
+        "ip": "166.0",
+        "saves": 0
+      }
+    },
+    {
+      "id": "656605",
+      "name": "Mitch Keller",
+      "team": "Pittsburgh Pirates",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 50,
+        "movement": 35,
+        "control": 55,
+        "stamina": 45,
+        "deception": 40,
+        "groundball": 60
+      },
+      "stats": {
+        "era": "4.19",
+        "whip": "1.26",
+        "so": 150,
+        "ip": "176.1",
+        "saves": 0
+      }
+    },
+    {
+      "id": "665152",
+      "name": "Dean Kremer",
+      "team": "Baltimore Orioles",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 40,
+        "movement": 55,
+        "control": 55,
+        "stamina": 45,
+        "deception": 35,
+        "groundball": 35
+      },
+      "stats": {
+        "era": "4.19",
+        "whip": "1.21",
+        "so": 142,
+        "ip": "171.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "656849",
+      "name": "David Peterson",
+      "team": "New York Mets",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 30,
+        "movement": 25,
+        "control": 35,
+        "stamina": 45,
+        "deception": 40,
+        "groundball": 75
+      },
+      "stats": {
+        "era": "4.22",
+        "whip": "1.37",
+        "so": 150,
+        "ip": "168.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "676440",
+      "name": "Tanner Bibee",
+      "team": "Cleveland Guardians",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 50,
+        "movement": 55,
+        "control": 50,
+        "stamina": 65,
+        "deception": 40,
+        "groundball": 55
+      },
+      "stats": {
+        "era": "4.24",
+        "whip": "1.23",
+        "so": 162,
+        "ip": "182.1",
+        "saves": 0
+      }
+    },
+    {
+      "id": "667755",
+      "name": "José Soriano",
+      "team": "Los Angeles Angels",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 80,
+        "movement": 40,
+        "control": 20,
+        "stamina": 40,
+        "deception": 45,
+        "groundball": 80
+      },
+      "stats": {
+        "era": "4.26",
+        "whip": "1.40",
+        "so": 152,
+        "ip": "169.0",
+        "saves": 0
+      }
+    },
+    {
+      "id": "543243",
+      "name": "Sonny Gray",
+      "team": "St. Louis Cardinals",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 30,
+        "movement": 55,
+        "control": 75,
+        "stamina": 55,
+        "deception": 70,
+        "groundball": 60
+      },
+      "stats": {
+        "era": "4.28",
+        "whip": "1.23",
+        "so": 201,
+        "ip": "180.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "701542",
+      "name": "Will Warren",
+      "team": "New York Yankees",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 40,
+        "movement": 30,
+        "control": 25,
+        "stamina": 20,
+        "deception": 65,
+        "groundball": 60
+      },
+      "stats": {
+        "era": "4.44",
+        "whip": "1.37",
+        "so": 171,
+        "ip": "162.1",
+        "saves": 0
+      }
+    },
+    {
+      "id": "607259",
+      "name": "Nick Martinez",
+      "team": "Cincinnati Reds",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 30,
+        "movement": 50,
+        "control": 65,
+        "stamina": 25,
+        "deception": 25,
+        "groundball": 45
+      },
+      "stats": {
+        "era": "4.45",
+        "whip": "1.21",
+        "so": 116,
+        "ip": "165.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "622663",
+      "name": "Luis Severino",
+      "team": "Athletics",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 65,
+        "movement": 30,
+        "control": 45,
+        "stamina": 40,
+        "deception": 30,
+        "groundball": 40
+      },
+      "stats": {
+        "era": "4.54",
+        "whip": "1.30",
+        "so": 124,
+        "ip": "162.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "656302",
+      "name": "Dylan Cease",
+      "team": "San Diego Padres",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 75,
+        "movement": 55,
+        "control": 25,
+        "stamina": 30,
+        "deception": 80,
+        "groundball": 30
+      },
+      "stats": {
+        "era": "4.55",
+        "whip": "1.33",
+        "so": 215,
+        "ip": "168.0",
+        "saves": 0
+      }
+    },
+    {
+      "id": "543294",
+      "name": "Kyle Hendricks",
+      "team": "Los Angeles Angels",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 20,
+        "movement": 45,
+        "control": 60,
+        "stamina": 30,
+        "deception": 25,
+        "groundball": 40
+      },
+      "stats": {
+        "era": "4.76",
+        "whip": "1.28",
+        "so": 114,
+        "ip": "164.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "668678",
+      "name": "Zac Gallen",
+      "team": "Arizona Diamondbacks",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 40,
+        "movement": 40,
+        "control": 40,
+        "stamina": 65,
+        "deception": 50,
+        "groundball": 55
+      },
+      "stats": {
+        "era": "4.83",
+        "whip": "1.26",
+        "so": 175,
+        "ip": "192.0",
+        "saves": 0
+      }
+    },
+    {
+      "id": "669358",
+      "name": "Shane Baz",
+      "team": "Tampa Bay Rays",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 75,
+        "movement": 50,
+        "control": 40,
+        "stamina": 35,
+        "deception": 65,
+        "groundball": 65
+      },
+      "stats": {
+        "era": "4.87",
+        "whip": "1.33",
+        "so": 176,
+        "ip": "166.1",
+        "saves": 0
+      }
+    },
+    {
+      "id": "607536",
+      "name": "Kyle Freeland",
+      "team": "Colorado Rockies",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 25,
+        "movement": 25,
+        "control": 70,
+        "stamina": 25,
+        "deception": 30,
+        "groundball": 45
+      },
+      "stats": {
+        "era": "4.98",
+        "whip": "1.42",
+        "so": 124,
+        "ip": "162.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "694297",
+      "name": "Brandon Pfaadt",
+      "team": "Arizona Diamondbacks",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 45,
+        "movement": 25,
+        "control": 70,
+        "stamina": 45,
+        "deception": 40,
+        "groundball": 55
+      },
+      "stats": {
+        "era": "5.25",
+        "whip": "1.33",
+        "so": 147,
+        "ip": "176.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "669467",
+      "name": "Andre Pallante",
+      "team": "St. Louis Cardinals",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 60,
+        "movement": 30,
+        "control": 25,
+        "stamina": 25,
+        "deception": 20,
+        "groundball": 80
+      },
+      "stats": {
+        "era": "5.31",
+        "whip": "1.44",
+        "so": 111,
+        "ip": "162.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "645261",
+      "name": "Sandy Alcantara",
+      "team": "Miami Marlins",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 80,
+        "movement": 30,
+        "control": 55,
+        "stamina": 50,
+        "deception": 35,
+        "groundball": 65
+      },
+      "stats": {
+        "era": "5.36",
+        "whip": "1.27",
+        "so": 142,
+        "ip": "174.2",
+        "saves": 0
+      }
+    },
+    {
+      "id": "680730",
+      "name": "Mitchell Parker",
+      "team": "Washington Nationals",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 35,
+        "movement": 20,
+        "control": 50,
+        "stamina": 20,
+        "deception": 20,
+        "groundball": 25
+      },
+      "stats": {
+        "era": "5.68",
+        "whip": "1.43",
+        "so": 103,
+        "ip": "164.2",
+        "saves": 1
+      }
+    },
+    {
+      "id": "663623",
+      "name": "Jake Irvin",
+      "team": "Washington Nationals",
+      "position": "SP",
+      "type": "pitcher",
+      "grades": {
+        "velocity": 30,
+        "movement": 20,
+        "control": 45,
+        "stamina": 45,
+        "deception": 20,
+        "groundball": 55
+      },
+      "stats": {
+        "era": "5.70",
+        "whip": "1.43",
+        "so": 124,
+        "ip": "180.0",
+        "saves": 0
+      }
+    }
+  ]
+}
