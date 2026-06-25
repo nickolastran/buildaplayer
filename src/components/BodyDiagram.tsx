@@ -2,6 +2,7 @@
 
 import { attributesFor, scaleTo99 } from "@/lib/engine";
 import type { CustomBuild, PlayerType } from "@/lib/engine";
+import { PlayerSilhouette } from "./PlayerSilhouette";
 
 interface BodyDiagramProps {
   mode: PlayerType;
@@ -83,19 +84,9 @@ export function BodyDiagram({
         stroke="rgba(148,163,184,0.12)"
       />
 
-      {/* stylized athlete silhouette */}
-      <g fill="#243045" stroke="rgba(148,163,184,0.18)" strokeWidth="1.5" strokeLinejoin="round">
-        <circle cx="282" cy="66" r="26" />
-        <path d="M252,98 Q282,88 312,98 L316,212 Q282,228 248,212 Z" />
-        {/* raised lead arm */}
-        <path d="M256,106 L206,150 L220,164 L270,124 Z" />
-        {/* trail arm */}
-        <path d="M308,106 L332,212 L316,216 L292,120 Z" />
-        {/* legs */}
-        <path d="M250,212 L242,338 L262,338 L272,214 Z" />
-        <path d="M312,212 L320,338 L300,338 L290,214 Z" />
-        <ellipse cx="252" cy="344" rx="16" ry="7" />
-        <ellipse cx="310" cy="344" rx="16" ry="7" />
+      {/* real player silhouette illustration */}
+      <g transform="translate(162 28) scale(0.86)">
+        <PlayerSilhouette mode={mode} />
       </g>
 
       {metas.map((meta, i) => {

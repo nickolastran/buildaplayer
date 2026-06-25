@@ -82,9 +82,13 @@ describe("CandidateColumn (vertical select)", () => {
 });
 
 describe("AdvancedStats", () => {
-  it("shows a prompt when no player is focused", () => {
+  it("renders the stat grid scaffold (with em dashes) even when empty", () => {
     render(<AdvancedStats player={undefined} mode="hitter" />);
-    expect(screen.getByText(/hover or select a player/i)).toBeInTheDocument();
+    // labels are always present so the panel never resizes on hover
+    expect(screen.getByText("xwOBA")).toBeInTheDocument();
+    expect(screen.getByText("BB%")).toBeInTheDocument();
+    // values render as em dashes when no player is focused
+    expect(screen.getAllByText("—").length).toBeGreaterThan(1);
   });
 
   it("renders the focused player's advanced metrics", () => {

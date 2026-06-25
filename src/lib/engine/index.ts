@@ -26,3 +26,4 @@ export {
 export { mulberry32, randomSeed } from "./rng";
 export { headshotUrl } from "./headshot";
 export { ANALYTICS, formatStat, type AnalyticStat } from "./analytics";
+export { findComparables, type PlayerComparison } from "./compare";
