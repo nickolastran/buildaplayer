@@ -1,5 +1,6 @@
 "use client";
 
+import { motion } from "framer-motion";
 import type { AttributeMeta, CustomBuild } from "@/lib/engine";
 
 interface BuildProgressProps {
@@ -62,7 +63,11 @@ export function BuildProgress({
             {build.complete ? "complete" : `${build.slotsLeft} slots left`}
           </p>
         </div>
-        <div
+        <motion.div
+          key={build.complete ? `ovr-${build.rating}` : "ovr-pending"}
+          initial={{ scale: build.complete ? 0.6 : 1, opacity: 0.6 }}
+          animate={{ scale: 1, opacity: 1 }}
+          transition={{ type: "spring", stiffness: 420, damping: 18 }}
           aria-label={
             build.complete
               ? `Overall rating ${build.rating} out of 99`
@@ -76,7 +81,7 @@ export function BuildProgress({
           ].join(" ")}
         >
           {build.complete ? build.rating : "—"}
-        </div>
+        </motion.div>
       </div>
     </div>
   );

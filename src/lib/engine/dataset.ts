@@ -13,7 +13,7 @@ function normalizePlayer(p: RealPlayer, type: PlayerType): RealPlayer {
   for (const key of attributeKeysFor(type)) {
     grades[key] = makeGrade(Number(p.grades?.[key] ?? 50));
   }
-  return { ...p, type, grades };
+  return { ...p, type, grades, advanced: p.advanced ?? {} };
 }
 
 // JSON is typed as concrete literals that don't overlap the branded grade

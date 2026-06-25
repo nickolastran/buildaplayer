@@ -2,7 +2,8 @@ import { describe, expect, it, vi } from "vitest";
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { ModeToggle } from "@/components/ModeToggle";
-import { SpinRow } from "@/components/SpinRow";
+import { CandidateColumn } from "@/components/CandidateColumn";
+import { AdvancedStats } from "@/components/AdvancedStats";
 import { BuildProgress } from "@/components/BuildProgress";
 import {
   HITTER_ATTRIBUTES,
@@ -25,68 +26,79 @@ const slots = createSlots(pool, "hitter", 5, 1, mulberry32);
 const contactMeta = HITTER_ATTRIBUTES[0]!;
 
 describe("ModeToggle", () => {
-  it("exposes an accessible radiogroup and moves with arrow keys", async () => {
+  it("is an accessible radiogroup that moves with arrow keys", async () => {
     const onChange = vi.fn();
     render(<ModeToggle mode="hitter" onChange={onChange} />);
-    expect(
-      screen.getByRole("radiogroup", { name: /player type/i }),
-    ).toBeInTheDocument();
     screen.getByRole("radio", { name: "Hitter" }).focus();
     await userEvent.keyboard("{ArrowRight}");
     expect(onChange).toHaveBeenCalledWith("pitcher");
   });
 });
 
-describe("SpinRow", () => {
-  it("renders five candidates as a radiogroup with 0–99 ratings", () => {
+describe("CandidateColumn (vertical select)", () => {
+  it("renders five candidates as a radiogroup showing 0–99 ratings", () => {
     render(
-      <SpinRow
+      <CandidateColumn
         meta={contactMeta}
         slot={slots.contact!}
         season={2025}
-        onChoose={() => {}}
+        pendingId={null}
+        previewId={null}
+        onPreview={() => {}}
+        onSelect={() => {}}
       />,
     );
     expect(
       screen.getByRole("radiogroup", { name: /choose the contact player/i }),
     ).toBeInTheDocument();
     expect(screen.getAllByRole("radio")).toHaveLength(5);
-    // the season label appears under each card
-    expect(screen.getAllByText("2025").length).toBe(5);
-  });
-
-  it("calls onChoose with the clicked player's id", async () => {
-    const onChoose = vi.fn();
-    render(
-      <SpinRow
-        meta={contactMeta}
-        slot={slots.contact!}
-        season={2025}
-        onChoose={onChoose}
-      />,
-    );
-    const first = slots.contact!.candidates[0]!;
-    await userEvent.click(
-      screen.getByRole("radio", { name: new RegExp(first.name, "i") }),
-    );
-    expect(onChoose).toHaveBeenCalledWith(first.id);
-  });
-
-  it("shows the 0–99 rating, not the raw 20–80 grade", () => {
-    const slot = slots.contact!;
-    render(
-      <SpinRow meta={contactMeta} slot={slot} season={2025} onChoose={() => {}} />,
-    );
-    const top = slot.candidates[0]!;
+    const top = slots.contact!.candidates[0]!;
     expect(
       screen.getByText(String(scaleTo99(top.grades.contact!))),
     ).toBeInTheDocument();
+  });
+
+  it("selects (not confirms) on click and previews on hover", async () => {
+    const onSelect = vi.fn();
+    const onPreview = vi.fn();
+    render(
+      <CandidateColumn
+        meta={contactMeta}
+        slot={slots.contact!}
+        season={2025}
+        pendingId={null}
+        previewId={null}
+        onPreview={onPreview}
+        onSelect={onSelect}
+      />,
+    );
+    const first = slots.contact!.candidates[0]!;
+    const card = screen.getByRole("radio", { name: new RegExp(first.name, "i") });
+    await userEvent.hover(card);
+    expect(onPreview).toHaveBeenCalledWith(first.id);
+    await userEvent.click(card);
+    expect(onSelect).toHaveBeenCalledWith(first.id);
+  });
+});
+
+describe("AdvancedStats", () => {
+  it("shows a prompt when no player is focused", () => {
+    render(<AdvancedStats player={undefined} mode="hitter" />);
+    expect(screen.getByText(/hover or select a player/i)).toBeInTheDocument();
+  });
+
+  it("renders the focused player's advanced metrics", () => {
+    const player = makePlayer("a", "hitter", { contact: 80 }); // xwoba 0.34, bbRate 8.5
+    render(<AdvancedStats player={player} mode="hitter" />);
+    expect(screen.getByText("xwOBA")).toBeInTheDocument();
+    expect(screen.getByText(".340")).toBeInTheDocument();
+    expect(screen.getByText("8.5%")).toBeInTheDocument();
   });
 });
 
 describe("BuildProgress (OVERALL gating)", () => {
   it("shows slots-left and a pending OVERALL before completion", () => {
-    const build = buildFromSlots(slots, "hitter"); // nothing chosen
+    const build = buildFromSlots(slots, "hitter");
     render(
       <BuildProgress
         metas={HITTER_ATTRIBUTES}

@@ -344,37 +344,80 @@ async function main() {
   const hitGrades = deriveHitterGrades(hitters, savantHit);
   const pitGrades = derivePitcherGrades(pitchers, savantPit);
 
-  const hitterOut = hitters.map((h, i) => ({
-    id: String(h.player.id),
-    name: h.player.fullName,
-    team: h.team?.name ?? "",
-    position: h.position?.abbreviation ?? "",
-    type: "hitter",
-    grades: hitGrades[i],
-    stats: {
-      avg: h.stat.avg,
-      hr: h.stat.homeRuns,
-      rbi: h.stat.rbi,
-      sb: h.stat.stolenBases,
-      ops: h.stat.ops,
-    },
-  }));
+  // Round to `d` decimals, or null when the source value is missing.
+  const round = (v, d = 1) =>
+    Number.isFinite(v) ? Math.round(v * 10 ** d) / 10 ** d : null;
+  const pct = (n, d) => (num(d) ? round(((num(n) ?? 0) / num(d)) * 100, 1) : null);
 
-  const pitcherOut = pitchers.map((p, i) => ({
-    id: String(p.player.id),
-    name: p.player.fullName,
-    team: p.team?.name ?? "",
-    position: (num(p.stat.gamesStarted) ?? 0) > 0 ? "SP" : "RP",
-    type: "pitcher",
-    grades: pitGrades[i],
-    stats: {
-      era: p.stat.era,
-      whip: p.stat.whip,
-      so: p.stat.strikeOuts,
-      ip: p.stat.inningsPitched,
-      saves: p.stat.saves,
-    },
-  }));
+  const hitterOut = hitters.map((h, i) => {
+    const id = h.player.id;
+    const s = h.stat;
+    const x = savantHit.xbat.get(id);
+    const sp = savantHit.sprint.get(id);
+    const arm = savantHit.arm.get(id);
+    const oaa = savantHit.oaa.get(id);
+    return {
+      id: String(id),
+      name: h.player.fullName,
+      team: h.team?.name ?? "",
+      position: h.position?.abbreviation ?? "",
+      type: "hitter",
+      grades: hitGrades[i],
+      stats: {
+        avg: s.avg,
+        hr: s.homeRuns,
+        rbi: s.rbi,
+        sb: s.stolenBases,
+        ops: s.ops,
+      },
+      // Advanced analytics (the real Statcast inputs behind the tool grades).
+      advanced: {
+        xwoba: x ? round(num(x.est_woba), 3) : null,
+        xslg: x ? round(num(x.est_slg), 3) : null,
+        xba: x ? round(num(x.est_ba), 3) : null,
+        sprint: sp ? round(num(sp.sprint_speed), 1) : null,
+        arm: arm ? round(num(arm.max_arm_strength), 1) : null,
+        oaa: oaa ? round(num(oaa.outs_above_average), 0) : null,
+        bbRate: pct(s.baseOnBalls, s.plateAppearances),
+        kRate: pct(s.strikeOuts, s.plateAppearances),
+      },
+    };
+  });
+
+  const pitcherOut = pitchers.map((p, i) => {
+    const id = p.player.id;
+    const s = p.stat;
+    const x = savantPit.xpit.get(id);
+    const v = savantPit.velo.get(id);
+    const fastball = v
+      ? [num(v.ff_avg_speed), num(v.si_avg_speed), num(v.fc_avg_speed)].filter(
+          Number.isFinite,
+        )
+      : [];
+    return {
+      id: String(id),
+      name: p.player.fullName,
+      team: p.team?.name ?? "",
+      position: (num(s.gamesStarted) ?? 0) > 0 ? "SP" : "RP",
+      type: "pitcher",
+      grades: pitGrades[i],
+      stats: {
+        era: s.era,
+        whip: s.whip,
+        so: s.strikeOuts,
+        ip: s.inningsPitched,
+        saves: s.saves,
+      },
+      advanced: {
+        velo: fastball.length ? round(Math.max(...fastball), 1) : null,
+        xwoba: x ? round(num(x.est_woba), 3) : null,
+        xera: x ? round(num(x.xera), 2) : null,
+        k9: round(num(s.strikeoutsPer9Inn), 1),
+        bb9: round(num(s.walksPer9Inn), 1),
+        gbao: round(num(s.groundOutsToAirouts), 2),
+      },
+    };
+  });
 
   const dataset = {
     season: SEASON,

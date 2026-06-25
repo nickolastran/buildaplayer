@@ -69,6 +69,8 @@ export interface RealPlayer {
   grades: Attributes;
   /** A few human-readable season stats for display (avg, hr, era, …). */
   stats: Record<string, string | number>;
+  /** Advanced Statcast analytics behind the grades (xwOBA, sprint, velo, …). */
+  advanced: Record<string, number | null>;
 }
 
 /** The bundled, season-stamped dataset of real players. */

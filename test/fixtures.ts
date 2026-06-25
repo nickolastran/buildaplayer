@@ -21,5 +21,9 @@ export function makePlayer(
     type,
     grades: g,
     stats: type === "hitter" ? { avg: ".275", hr: 20 } : { era: "3.50", so: 150 },
+    advanced:
+      type === "hitter"
+        ? { xwoba: 0.34, xslg: 0.45, sprint: 27, bbRate: 8.5, kRate: 22 }
+        : { velo: 95, xwoba: 0.3, xera: 3.5, k9: 9, bb9: 2.5, gbao: 1.2 },
   };
 }

@@ -12,6 +12,7 @@
     "test:watch": "vitest"
   },
   "dependencies": {
+    "framer-motion": "^12.42.0",
     "next": "^15.5.19",
     "react": "19.0.0",
     "react-dom": "19.0.0"
